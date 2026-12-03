@@ -4,11 +4,14 @@
 - [Home](https://github.com/BigCatMellow/MAPSL/wiki/Home)
 - [What MAPS_L Is](https://github.com/BigCatMellow/MAPSL/wiki/What-MAPS_L-Is)
 - [First Task Walkthrough](https://github.com/BigCatMellow/MAPSL/wiki/First-Task-Walkthrough)
+- [Work System and Research](https://github.com/BigCatMellow/MAPSL/wiki/Work-System-and-Research)
 - [THINK and PLAN](https://github.com/BigCatMellow/MAPSL/wiki/Methods-and-Protocols#think-and-plan)
 - [Methods and Protocols](https://github.com/BigCatMellow/MAPSL/wiki/Methods-and-Protocols)
 - [Spiderweb and Information Architecture](https://github.com/BigCatMellow/MAPSL/wiki/Spiderweb-and-Information-Architecture)
 
 **How it works**
+- [Orchestration and Worker Routing](https://github.com/BigCatMellow/MAPSL/wiki/Orchestration-and-Worker-Routing)
+- [Runtime Architecture and Controls](https://github.com/BigCatMellow/MAPSL/wiki/Runtime-Architecture-and-Controls)
 - [Task, Run and Flow Lifecycle](https://github.com/BigCatMellow/MAPSL/wiki/Task%2C-Run-and-Flow-Lifecycle)
 - [Execution, Recovery and Worktrees](https://github.com/BigCatMellow/MAPSL/wiki/Execution%2C-Recovery-and-Worktrees)
 - [Context, Memory, Skills and Capabilities](https://github.com/BigCatMellow/MAPSL/wiki/Context%2C-Memory%2C-Skills-and-Capabilities)
@@ -20,4 +23,4 @@
 - [Development and research](https://github.com/BigCatMellow/MAPSL/wiki/Development)
 - [Capability Status](https://github.com/BigCatMellow/MAPSL/wiki/Capability-Status)
 
-[Contract](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/AGENTS.md) · [Current state](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/state/CURRENT.md) · [Roadmap](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/work/roadmaps/00-MASTER-MAPS-CAPABILITY-ROADMAP.md)
+[Contract](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/AGENTS.md) · [Current state](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/state/CURRENT.md) · [Roadmap](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/work/roadmaps/00-MASTER-MAPS-CAPABILITY-ROADMAP.md)

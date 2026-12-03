@@ -8,12 +8,12 @@ Back to [Home](https://github.com/BigCatMellow/MAPSL/wiki/Home).
 ## First run and fresh clone
 
 For repository work, begin with
-[`docs/FIRST_RUN.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/docs/FIRST_RUN.md):
+[`docs/FIRST_RUN.md`](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/docs/FIRST_RUN.md):
 read `AGENTS.md`, recover the approved roadmap/task, then select one relevant
 method from the playbook index.
 
 For a new runtime installation, use the preview-first route in
-[`docs/FRESH_INSTALL.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/docs/FRESH_INSTALL.md):
+[`docs/FRESH_INSTALL.md`](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/docs/FRESH_INSTALL.md):
 
 ```bash
 bash scripts/install_maps.sh
@@ -27,6 +27,18 @@ real provider sessions.
 
 Windows currently uses the manual control-plane setup route rather than the
 Bash installer.
+
+## Portable use in another project
+
+The [portable deployment guide](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/docs/FRESH_INSTALL.md#external-git-project-portable-markdown-convention-candidate)
+explains the separate Markdown-only setup. The
+[preflight](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/scripts/portable_target_preflight.py) inspects distinct
+existing Git roots; [initializer](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/scripts/portable_target_init.py)
+previews by default and creates only missing project-local files on explicit
+apply. It does not install runtime state, hooks, CI or provider sessions and
+does not transfer MAPSL authority. Apply currently requires Linux/macOS;
+the runtime itself has a manual Windows setup route. Disposable target proof
+is not an authorized external-project pilot.
 
 ## CLI discovery
 
@@ -65,7 +77,7 @@ the gate.
 
 ## Coordination housekeeping
 
-[`scripts/coordination_housekeeping.py`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/scripts/coordination_housekeeping.py)
+[`scripts/coordination_housekeeping.py`](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/scripts/coordination_housekeeping.py)
 handles two narrow, mechanical GitHub backlog problems:
 
 - promote a draft only when current-head handoff evidence exists and CI is
@@ -92,7 +104,7 @@ for missing-directory registrations only. It never removes a live worktree
 directory or deletes a branch.
 
 Writable dispatched work must still follow
-[`playbook/WORKTREE_ISOLATION.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/playbook/WORKTREE_ISOLATION.md).
+[`playbook/WORKTREE_ISOLATION.md`](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/playbook/WORKTREE_ISOLATION.md).
 
 ## Spiderweb information-integrity checks
 
@@ -102,7 +114,7 @@ structural risks; a semantic reconciliation pass determines whether any
 evidence-backed correction is needed. It does not own task truth.
 
 Run the current checker through
-[`scripts/check_spiderweb.py`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/scripts/check_spiderweb.py).
+[`scripts/check_spiderweb.py`](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/scripts/check_spiderweb.py).
 By default it excludes:
 
 - `.git`, `.venv`, `.maps`, `.hcom`, caches, and `node_modules`;
@@ -116,12 +128,12 @@ and a separately authorized repair path handles it.
 
 ## Wiki maintenance
 
-The canonical wiki source is [docs/wiki](https://github.com/BigCatMellow/MAPSL/tree/2ba3f76fc11095119387547d3fbc6ba270206544/docs/wiki). The
-[projection tool](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/tools/project_wiki_links.py) validates relative
+The canonical wiki source is [docs/wiki](https://github.com/BigCatMellow/MAPSL/tree/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/docs/wiki). The
+[projection tool](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/tools/project_wiki_links.py) validates relative
 targets and pins repository links to the published revision. The
-[publication workflow](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/.github/workflows/sync-wiki.yml) requires
+[publication workflow](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/.github/workflows/sync-wiki.yml) requires
 successor main and MAPS_WIKI_PUBLISH=ON. The owner separately authorized
-[labeled development-preview publication](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/migration/PLAN.md#wiki-publication-before-cutover-owner-decision-2026-12-03)
+[labeled development-preview publication](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/migration/PLAN.md#wiki-publication-before-cutover-owner-decision-2026-12-03)
 before runtime cutover. No runtime merge or automation activation is necessary.
 
 For an authorized one-time preview, use an authenticated local Git checkout
@@ -153,20 +165,20 @@ Home and its navigation after pushing.
 
 ## Merge gate
 
-Use the [repository contract](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/AGENTS.md) and the
-[successor authorization record](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/work/coordination/standing-merge-authorization.md)
+Use the [repository contract](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/AGENTS.md) and the
+[successor authorization record](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/work/coordination/standing-merge-authorization.md)
 to determine whether a merge is authorized. See [Review, Authority and Merge Safety](https://github.com/BigCatMellow/MAPSL/wiki/Review%2C-Authority-and-Merge-Safety).
 
 ## Useful source routes
 
 | Need | Source |
 | --- | --- |
-| Select a method | [`playbook/INDEX.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/playbook/INDEX.md) |
-| Runtime responsibility/setup | [`playbook/CONTROL_PLANE.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/playbook/CONTROL_PLANE.md) |
-| Find a durable work record | [`work/README.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/work/README.md) |
-| Capability/roadmap question | [`work/roadmaps/README.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/work/roadmaps/README.md) |
-| Live role-bound PR coordination | [`work/coordination/README.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/work/coordination/README.md), then GitHub |
-| Cross-session continuation | [`state/CURRENT.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/state/CURRENT.md), linked handoff, then GitHub |
+| Select a method | [`playbook/INDEX.md`](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/playbook/INDEX.md) |
+| Runtime responsibility/setup | [`playbook/CONTROL_PLANE.md`](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/playbook/CONTROL_PLANE.md) |
+| Find a durable work record | [`work/README.md`](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/work/README.md) |
+| Capability/roadmap question | [`work/roadmaps/README.md`](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/work/roadmaps/README.md) |
+| Live role-bound PR coordination | [`work/coordination/README.md`](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/work/coordination/README.md), then GitHub |
+| Cross-session continuation | [`state/CURRENT.md`](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/state/CURRENT.md), linked handoff, then GitHub |
 
 Do not browse large directories when one of these routes already names the
 authoritative owner.

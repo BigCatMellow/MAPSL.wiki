@@ -35,6 +35,20 @@ receive the task contract, exact output/revision, acceptance criteria, evidence,
 and only the necessary reference material—not the author's entire reasoning
 history.
 
+## Tenth Seat Review
+
+Ordinary independent review checks correctness. The
+[Tenth Seat method](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/playbook/TENTH_SEAT_REVIEW.md) additionally asks a
+separate agent to articulate the strongest credible opposing case when either
+of two narrow triggers applies: a zero-finding review that flips a durable
+status claim to settled, or a substantively clean trajectory check after two
+passes that each found a real issue. Record the minority report whether or not
+it changes the decision. It is not a veto, a requirement to disagree, or a
+routine review stage.
+
+The source protocol is a modern constructed method inspired by historical
+ideas, not a verified industry standard or authentic historical procedure.
+
 ## Revision-bound evidence and revalidation
 
 Review evidence is bound to the code state the reviewer inspected. If a PR is
@@ -48,8 +62,8 @@ needs fresh review. The intended standing merge gate separately requires authent
 GitHub approval on the live PR head. Successor bootstrap and actual branch
 protection are not established by the design alone.
 
-See [the verifier](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/scripts/check_review_evidence.py) and
-[the review method](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/playbook/MODEL_CAPABILITY_ROUTING.md).
+See [the verifier](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/scripts/check_review_evidence.py) and
+[the review method](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/playbook/MODEL_CAPABILITY_ROUTING.md).
 
 ## Authorized operators
 
@@ -92,9 +106,9 @@ automatically gate every other operator-shaped action in the runtime.
 
 ## Repository merge authority
 
-The [repository contract](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/AGENTS.md)
-owns the merge route. Check the [successor authorization record](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/work/coordination/standing-merge-authorization.md)
-and [current review guidance](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/docs/CHECKS_AND_BALANCES.md) before considering a merge.
+The [repository contract](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/AGENTS.md)
+owns the merge route. Check the [successor authorization record](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/work/coordination/standing-merge-authorization.md)
+and [current review guidance](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/docs/CHECKS_AND_BALANCES.md) before considering a merge.
 A source-repository authorization or hcom message cannot authorize successor cutover.
 The owner decides cutover separately.
 
@@ -105,6 +119,16 @@ review evidence. The connected GitHub identity may be shared by several agents,
 so GitHub account identity alone cannot prove reviewer independence. The
 committed evidence binds a named independent reviewer and exact reviewed head;
 the operating process must still ensure the reviewer is genuinely separate.
+
+## Agentic security
+
+The [threat model](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/work/security/AGENTIC_THREAT_MODEL.md) identifies
+instruction hijacking, identity confusion, excessive privilege, stale
+authority, poisoned context/Skills and unsafe automation. Canonical task
+policy and operator approval outrank text from any tool, file or agent.
+The [runtime controls guide](https://github.com/BigCatMellow/MAPSL/wiki/Runtime-Architecture-and-Controls) distinguishes
+enforced boundaries from planned or opt-in controls; this is not a security
+certification.
 
 ## HOLD, STOP, and operator acknowledgement
 
@@ -117,7 +141,7 @@ These mechanisms solve different problems:
   general `--force` escape hatch and does not grant unrelated authority.
 
 Sources:
-[`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/AGENTS.md),
-[`docs/CHECKS_AND_BALANCES.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/docs/CHECKS_AND_BALANCES.md),
+[`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/AGENTS.md),
+[`docs/CHECKS_AND_BALANCES.md`](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/docs/CHECKS_AND_BALANCES.md),
 and
-[`playbook/EXECUTION_INTEGRITY.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/playbook/EXECUTION_INTEGRITY.md).
+[`playbook/EXECUTION_INTEGRITY.md`](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/playbook/EXECUTION_INTEGRITY.md).

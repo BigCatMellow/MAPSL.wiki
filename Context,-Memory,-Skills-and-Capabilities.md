@@ -94,7 +94,7 @@ claim.
 The source had not closed 6.22. The November 30 candidate records scoped
 VERIFIED evidence: the real guarded send seam is exercised with fake transport;
 the provenance-denial branch requires injected mis-assembly. This is not a
-live-provider delivery proof. See [tests](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/tests/test_sec5_learning_operator_route.py).
+live-provider delivery proof. See [tests](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/tests/test_sec5_learning_operator_route.py).
 
 ## Skill discovery and progressive loading
 
@@ -180,8 +180,8 @@ Limits that should not be overstated:
 Capability 6.24 therefore remains **FINISH** in the successor checklist.
 
 Sources: current
-[`runtime/context_builder.py`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/runtime/context_builder.py),
-[`runtime/context_delivery.py`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/runtime/context_delivery.py),
-[`runtime/skills/`](https://github.com/BigCatMellow/MAPSL/tree/2ba3f76fc11095119387547d3fbc6ba270206544/runtime/skills),
+[`runtime/context_builder.py`](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/runtime/context_builder.py),
+[`runtime/context_delivery.py`](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/runtime/context_delivery.py),
+[`runtime/skills/`](https://github.com/BigCatMellow/MAPSL/tree/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/runtime/skills),
 and the
-[`capability checklist`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/work/roadmaps/CAPABILITY_CHECKLIST.md).
+[`capability checklist`](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/work/roadmaps/CAPABILITY_CHECKLIST.md).

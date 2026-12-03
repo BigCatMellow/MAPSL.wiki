@@ -130,6 +130,15 @@ unverified, overdue, or stale entries. Closing requires a concrete
 countermeasure, live verification, disposed follow-ups, and—where the fix must
 be observed over time—three clean trajectory arcs with no recurrence.
 
+## Outcomes are not the same as completion
+
+A reviewed task reaching DONE establishes its acceptance at that time. Later
+real-world observations may show success or failure. The runtime records these
+as append-only outcomes without silently reopening tasks or changing prior
+reviews. Severe or recurring failures may justify a frozen case and a reviewed
+lesson candidate. See [runtime outcome feedback](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/runtime/README.md#outcome-feedback)
+and [Work System and Research](https://github.com/BigCatMellow/MAPSL/wiki/Work-System-and-Research).
+
 ## Frozen regression cases
 
 A severe or repeated real incident can be converted into a deterministic
@@ -152,11 +161,11 @@ Promotion/retirement fail closed before operator registry genesis and require
 an authorized supplied actor inside the transaction after genesis. Guidance
 is scoped and freshness-aware; it cannot override policy. The registry does
 not authenticate the process/person supplying the actor ID. See
-[learning route evidence](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/work/tasks/sec5-learning-operator-route.md) and
+[learning route evidence](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/work/tasks/sec5-learning-operator-route.md) and
 [operator limits](https://github.com/BigCatMellow/MAPSL/wiki/Review%2C-Authority-and-Merge-Safety#authorized-operators).
 
 Sources:
-[`playbook/EMERGENCE.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/playbook/EMERGENCE.md),
-[`playbook/REPAIR_AND_LEARNING.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/playbook/REPAIR_AND_LEARNING.md),
+[`playbook/EMERGENCE.md`](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/playbook/EMERGENCE.md),
+[`playbook/REPAIR_AND_LEARNING.md`](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/playbook/REPAIR_AND_LEARNING.md),
 and
-[`tools/triage_status.py`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/tools/triage_status.py).
+[`tools/triage_status.py`](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/tools/triage_status.py).
