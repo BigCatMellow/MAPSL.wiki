@@ -1,0 +1,171 @@
+# Operator and Developer Tools
+
+This page routes to useful current tooling. It is not a replacement for the
+tool's `--help`, repository instructions, or the owning playbook.
+
+Back to [Home](https://github.com/BigCatMellow/MAPSL/wiki/Home).
+
+## First run and fresh clone
+
+For repository work, begin with
+[`docs/FIRST_RUN.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/docs/FIRST_RUN.md):
+read `AGENTS.md`, recover the approved roadmap/task, then select one relevant
+method from the playbook index.
+
+For a new runtime installation, use the preview-first route in
+[`docs/FRESH_INSTALL.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/docs/FRESH_INSTALL.md):
+
+```bash
+bash scripts/install_maps.sh
+bash scripts/install_maps.sh --apply --run-smoke
+```
+
+The preview performs no writes. The installer creates project-local `.venv/`,
+`.maps/state/`, and `.hcom/` state. hcom installation is optional and separate.
+The smoke test uses a temporary directory and does not send messages or control
+real provider sessions.
+
+Windows currently uses the manual control-plane setup route rather than the
+Bash installer.
+
+## CLI discovery
+
+The current top-level runtime CLI is:
+
+```bash
+python -m runtime.cli --help
+```
+
+Its important surface groups include task creation/shaping/claim/submission,
+trace and status, context planning, runs and session binding, recovery, flow,
+review, outcomes, operators, Skills, lessons, and frozen regression cases.
+
+Use the subcommand's live `--help` before executing a state-changing or
+enforcement path. The Wiki explains intent and boundaries; the CLI defines the
+current accepted arguments.
+
+## Local test runner
+
+CI's authoritative test is still the normal full unit-test discovery. For
+local work, use:
+
+```bash
+python scripts/run_tests_sharded.py
+```
+
+The sharded runner executes each top-level test module in its own subprocess,
+streams progress and heartbeats, imposes a per-module timeout, and returns a
+non-zero exit if any module fails, errors, or times out. This prevents long
+silent foreground runs from being mistaken for a hung process.
+
+Useful options include repeated `-k` module filters, `--timeout-per-module`,
+`--heartbeat`, and opt-in `--jobs`. Parallel jobs are not the default because
+some tests touch shared fixtures. The runner is a local aid; CI `test` remains
+the gate.
+
+## Coordination housekeeping
+
+[`scripts/coordination_housekeeping.py`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/scripts/coordination_housekeeping.py)
+handles two narrow, mechanical GitHub backlog problems:
+
+- promote a draft only when current-head handoff evidence exists and CI is
+  green; and
+- retarget a stacked PR whose base branch was squash-merged, but only when the
+  prior branch history identifies one unambiguous new base.
+
+It never merges, approves, closes, or edits PR content. Normal invocation is a
+dry run; `--apply` performs only those bounded changes. The tool is in the candidate; do not assume a scheduled successor workflow
+is active. Inspect live GitHub state.
+
+## Stale-worktree reporting
+
+The same script can inspect local worktrees:
+
+```bash
+python scripts/coordination_housekeeping.py --stale-worktrees
+python scripts/coordination_housekeeping.py --stale-worktrees --stale-days 14
+```
+
+Report mode labels missing-directory registrations and live worktrees whose
+last commit is older than the threshold. `--apply` runs `git worktree prune`
+for missing-directory registrations only. It never removes a live worktree
+directory or deletes a branch.
+
+Writable dispatched work must still follow
+[`playbook/WORKTREE_ISOLATION.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/playbook/WORKTREE_ISOLATION.md).
+
+## Spiderweb information-integrity checks
+
+Spiderweb is an advisory scan for broken routing, isolated durable records,
+duplicate IDs, stale pending records, and similar information-structure risks.
+It does not create task truth or automatically repair findings.
+
+Run the current checker through
+[`scripts/check_spiderweb.py`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/scripts/check_spiderweb.py).
+By default it excludes:
+
+- `.git`, `.venv`, `.maps`, `.hcom`, caches, and `node_modules`;
+- historical/archive and imported context roots; and
+- `.claude/worktrees/`, because local worktree copies would create duplicate
+  records and false broken-link findings.
+
+Worktrees can be included deliberately with `--include-worktrees`. Spiderweb
+findings remain advisory evidence until current sources confirm a real defect
+and a separately authorized repair path handles it.
+
+## Wiki maintenance
+
+The canonical wiki source is [docs/wiki](https://github.com/BigCatMellow/MAPSL/tree/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/docs/wiki). The
+[projection tool](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/tools/project_wiki_links.py) validates relative
+targets and pins repository links to the published revision. The
+[publication workflow](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/.github/workflows/sync-wiki.yml) requires
+successor main and MAPS_WIKI_PUBLISH=ON. The owner separately authorized
+[labeled development-preview publication](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/migration/PLAN.md#wiki-publication-before-cutover-owner-decision-2026-12-03)
+before runtime cutover. No runtime merge or automation activation is necessary.
+
+For an authorized one-time preview, use an authenticated local Git checkout
+of the exact reviewed documentation revision. Clone the separate wiki into
+a new directory, preserving any existing pages. From the MAPSL checkout:
+
+```bash
+git clone https://github.com/BigCatMellow/MAPSL.wiki.git wiki-out
+```
+
+```bash
+python3 tools/project_wiki_links.py wiki-out BigCatMellow/MAPSL "$(git rev-parse HEAD)"
+```
+
+```bash
+git -C wiki-out add -- '*.md'
+```
+
+```bash
+git -C wiki-out diff --cached --stat
+```
+
+Inspect the staged diff, confirm only the intended projection changed, then
+commit and push normally from the wiki checkout. Do not force-push or delete
+unrelated pages. If the wiki has never been initialized, the owner must first
+create its Home page in the GitHub wiki UI. If clone or push is denied, stop
+and resolve access rather than bypassing permissions. Verify the public wiki
+Home and its navigation after pushing.
+
+## Merge gate
+
+Use the [repository contract](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/AGENTS.md) and the
+[successor authorization record](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/work/coordination/standing-merge-authorization.md)
+to determine whether a merge is authorized. See [Review, Authority and Merge Safety](https://github.com/BigCatMellow/MAPSL/wiki/Review%2C-Authority-and-Merge-Safety).
+
+## Useful source routes
+
+| Need | Source |
+| --- | --- |
+| Select a method | [`playbook/INDEX.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/playbook/INDEX.md) |
+| Runtime responsibility/setup | [`playbook/CONTROL_PLANE.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/playbook/CONTROL_PLANE.md) |
+| Find a durable work record | [`work/README.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/work/README.md) |
+| Capability/roadmap question | [`work/roadmaps/README.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/work/roadmaps/README.md) |
+| Live role-bound PR coordination | [`work/coordination/README.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/work/coordination/README.md), then GitHub |
+| Cross-session continuation | [`state/CURRENT.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/state/CURRENT.md), linked handoff, then GitHub |
+
+Do not browse large directories when one of these routes already names the
+authoritative owner.
