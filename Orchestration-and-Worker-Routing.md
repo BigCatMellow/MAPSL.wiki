@@ -11,12 +11,12 @@ the outcome. Orchestration earns its cost through useful parallelism,
 specialization or independent challenge. Runtime-backed coordination is
 appropriate for durable concurrent ownership/recovery, not every request.
 
-[Model Capability Routing](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/playbook/MODEL_CAPABILITY_ROUTING.md) separates
+[Model Capability Routing](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/MODEL_CAPABILITY_ROUTING.md) separates
 model, harness and runtime: a model reasons, a harness supplies interaction
 and tool behavior, and a runtime provides execution. Competence belongs to
-the actual combination plus context and tools. The retained historical HPOM
+the actual combination plus context and tools. The retained historical Human-Paced Orchestration Model (HPOM)
 heuristic was consolidated into this method, not a required standalone system.
-[Source catalog](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/playbook/SOURCE_CATALOG.md) preserves provenance.
+[Source catalog](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/SOURCE_CATALOG.md) preserves provenance.
 
 | Worker class | Best fit |
 | --- | --- |
@@ -31,20 +31,20 @@ competence. A worker unable to observe necessary proof cannot close the task.
 
 ## Delegation and handoff
 
-[Helpers and Communication](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/playbook/HELPERS_AND_COMMUNICATION.md)
+[Helpers and Communication](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/HELPERS_AND_COMMUNICATION.md)
 owns bounded assignments, evidence targets, explicit stop conditions and
-communication. [Worktree Isolation](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/playbook/WORKTREE_ISOLATION.md)
+communication. [Worktree Isolation](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/WORKTREE_ISOLATION.md)
 separates writable concurrent work. The operator inspects returned evidence,
 resolves conflict, corrects/reassigns stalled work and continues until the
 parent outcome is complete or a true boundary blocks it. A child finishing
 does not finish the parent. See [Task Lifecycle](https://github.com/BigCatMellow/MAPSL/wiki/Task%2C-Run-and-Flow-Lifecycle).
 
-The [handoff register](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/work/handoffs/README.md) preserves forward
+The [handoff register](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/work/handoffs/README.md) preserves forward
 continuation and receipts; session or message presence is not authority.
 
 ## Optional helper lanes
 
-The [bounded helper runtime](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/runtime/helpers/README.md) offers one-shot
+The [bounded helper runtime](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/runtime/helpers/README.md) offers one-shot
 Ollama for scoped text/drafts and Aider for bounded edits. The parent task
 must already be ACTIVE; output paths cannot exceed its contract. Aider checks
 clean targets and out-of-scope changes without auto-reverting unrelated work.
@@ -55,11 +55,11 @@ inherits review or completion authority.
 hcom is optional session/message transport; RnS recovers known active work.
 [Execution and Recovery](https://github.com/BigCatMellow/MAPSL/wiki/Execution%2C-Recovery-and-Worktrees) explains
 the limits. Provider-specific instructions belong in
-[Provider and Tool Guidance](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/playbook/PROVIDER_AND_TOOL_GUIDANCE.md).
+[Provider and Tool Guidance](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/PROVIDER_AND_TOOL_GUIDANCE.md).
 
 ## DecisionBroker and Jev
 
-The optional [DecisionBroker](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/runtime/decision/README.md) is a bounded
+The optional [DecisionBroker](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/runtime/decision/README.md) is a bounded
 semantic judgment seam after deterministic eligibility checks. It can rank
 eligible tasks, reviews, workers and reviewers. Review evidence preflight and
 recovery suggestions remain advisory. It cannot invent candidates or
@@ -79,9 +79,19 @@ evaluation-only. No external provider was exercised by this wiki update.
 
 ## Detecting stalled work
 
-Read-only [status and waits](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/runtime/README.md#status-surface-v1) derive
+Read-only [status and waits](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/runtime/README.md#status-surface-v1) derive
 canonical ownership and dependency, approval and review waits. The
-[NO_PROGRESS advisory](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/runtime/no_progress.py) exists, but its production
+[NO_PROGRESS advisory](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/runtime/no_progress.py) exists, but its production
 signal feed is not wired; capability 6.20 is conditional. Do not treat a
 message, silent session or advisory as proof that a worker is stuck. Inspect
 actual state and use the bounded recovery or reassignment route.
+
+## Human-paced design and historical browser roles
+
+The [design history](https://github.com/BigCatMellow/MAPSL/wiki/Design-History-and-Recovered-Ideas) explains why the
+old fixed model tiers, Command Center cockpit and browser roles
+(TOWER, ANVIL/FOUNDRY, SENTINEL, SWITCHYARD) are not universal MAPSL
+requirements. Their useful principles survive in bounded worker routing,
+explicit role binding, separate feature/integrated review and dependency-first
+coordination. Current authority and the actual target project determine the
+applicable roles, not a historical label.

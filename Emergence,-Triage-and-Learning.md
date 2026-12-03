@@ -136,10 +136,10 @@ A reviewed task reaching DONE establishes its acceptance at that time. Later
 real-world observations may show success or failure. The runtime records these
 as append-only outcomes without silently reopening tasks or changing prior
 reviews. Severe or recurring failures may justify a frozen case and a reviewed
-lesson candidate. See [runtime outcome feedback](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/runtime/README.md#outcome-feedback)
+lesson candidate. See [runtime outcome feedback](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/runtime/README.md#outcome-feedback)
 and [Work System and Research](https://github.com/BigCatMellow/MAPSL/wiki/Work-System-and-Research).
 
-The [incident taxonomy](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/runtime/incident_taxonomy.py) names 19
+The [incident taxonomy](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/runtime/incident_taxonomy.py) names 19
 failure categories including tool failure, missing/poisoned context, routing,
 environment drift, review misses, authority-violation attempts, friction and
 UNKNOWN. Its classifier is a read-only exact-match vocabulary, not a
@@ -169,11 +169,11 @@ Promotion/retirement fail closed before operator registry genesis and require
 an authorized supplied actor inside the transaction after genesis. Guidance
 is scoped and freshness-aware; it cannot override policy. The registry does
 not authenticate the process/person supplying the actor ID. See
-[learning route evidence](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/work/tasks/sec5-learning-operator-route.md) and
+[learning route evidence](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/work/tasks/sec5-learning-operator-route.md) and
 [operator limits](https://github.com/BigCatMellow/MAPSL/wiki/Review%2C-Authority-and-Merge-Safety#authorized-operators).
 
 Sources:
-[`playbook/EMERGENCE.md`](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/playbook/EMERGENCE.md),
-[`playbook/REPAIR_AND_LEARNING.md`](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/playbook/REPAIR_AND_LEARNING.md),
+[`playbook/EMERGENCE.md`](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/EMERGENCE.md),
+[`playbook/REPAIR_AND_LEARNING.md`](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/REPAIR_AND_LEARNING.md),
 and
-[`tools/triage_status.py`](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/tools/triage_status.py).
+[`tools/triage_status.py`](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/tools/triage_status.py).

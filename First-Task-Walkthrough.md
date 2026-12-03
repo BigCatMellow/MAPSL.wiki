@@ -25,9 +25,9 @@ What would require fresh human reauthorization?
 
 If the target project has local agent instructions, read them. If working inside
 MAPSL, the canonical entry route is
-[`docs/FIRST_RUN.md`](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/docs/FIRST_RUN.md)
+[`docs/FIRST_RUN.md`](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/docs/FIRST_RUN.md)
 and the sole repository-wide contract is
-[`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/AGENTS.md).
+[`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/AGENTS.md).
 
 Do not transplant MAPSL-specific permissions into another repository.
 
@@ -55,7 +55,7 @@ next.
 ## Step 2 — Define DONE and shape the work
 
 If the project spans sessions, multiple tasks, or multiple agents, first use
-[`PROJECT_BOOTSTRAP.md`](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/playbook/PROJECT_BOOTSTRAP.md)
+[`PROJECT_BOOTSTRAP.md`](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/PROJECT_BOOTSTRAP.md)
 to inspect reality, define the parent DONE condition, plan backward, build the
 working roadmap, and identify the first wave. Do not jump straight into isolated
 child tasks without a coherent parent destination.
@@ -79,9 +79,9 @@ FAILURE / RECOVERY / ESCALATION
 ```
 
 Inside MAPSL, the canonical template is
-[`templates/task.md`](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/templates/task.md)
+[`templates/task.md`](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/templates/task.md)
 and consequential work must be `AGI READY` under
-[`playbook/AGI_STANDARD.md`](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/playbook/AGI_STANDARD.md).
+[`playbook/AGI_STANDARD.md`](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/AGI_STANDARD.md).
 
 The purpose is not longer prompts. It is removing consequential ambiguity.
 
@@ -266,10 +266,10 @@ If those answers are unclear, the orchestration state is not yet healthy.
 Do not rely on this wiki for repo-specific commands or current queue state.
 Follow the live repo:
 
-- [`docs/FIRST_RUN.md`](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/docs/FIRST_RUN.md)
-- [`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/AGENTS.md)
-- [`playbook/INDEX.md`](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/playbook/INDEX.md)
-- [`docs/CHECKS_AND_BALANCES.md`](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/docs/CHECKS_AND_BALANCES.md)
+- [`docs/FIRST_RUN.md`](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/docs/FIRST_RUN.md)
+- [`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/AGENTS.md)
+- [`playbook/INDEX.md`](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/INDEX.md)
+- [`docs/CHECKS_AND_BALANCES.md`](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/docs/CHECKS_AND_BALANCES.md)
 - live GitHub/CI and the active roadmap/task
 
 Repository mechanics change faster than this orientation page. The linked live

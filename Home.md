@@ -9,7 +9,7 @@ interface.
 This Wiki is the **orientation surface for a fresh agent** and an explanation
 layer. It is **not an authority store** or a source of live task state. For work
 in this repository, current
-[`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/AGENTS.md),
+[`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/AGENTS.md),
 approved roadmap/task scope, runtime state, merged code/tests, and current
 GitHub evidence take precedence.
 
@@ -26,10 +26,11 @@ GitHub evidence take precedence.
 - Need to understand the method/protocol structure: [Methods and Protocols](https://github.com/BigCatMellow/MAPSL/wiki/Methods-and-Protocols)
 - Want a practical example: [First Task Walkthrough](https://github.com/BigCatMellow/MAPSL/wiki/First-Task-Walkthrough)
 - How MAPSL is tested and improved: [Evaluation and Controlled Improvement](https://github.com/BigCatMellow/MAPSL/wiki/Evaluation-and-Controlled-Improvement)
+- Why the framework evolved: [Design History and Recovered Ideas](https://github.com/BigCatMellow/MAPSL/wiki/Design-History-and-Recovered-Ideas)
 - Need current development status: [Development](https://github.com/BigCatMellow/MAPSL/wiki/Development)
 - Need to know whether a capability is actually complete: [Capability Status](https://github.com/BigCatMellow/MAPSL/wiki/Capability-Status)
 - Working in this repository: follow
-  [`docs/FIRST_RUN.md`](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/docs/FIRST_RUN.md)
+  [`docs/FIRST_RUN.md`](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/docs/FIRST_RUN.md)
 
 The normal repository reading budget is:
 
@@ -112,10 +113,10 @@ The three complementary guides cover the overall [work system](https://github.co
 ## Optional `/pilot` entry point
 
 The repository includes a thin Agent Skill at
-[`/.claude/skills/pilot/SKILL.md`](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/.claude/skills/pilot/SKILL.md).
+[`/.claude/skills/pilot/SKILL.md`](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/.claude/skills/pilot/SKILL.md).
 When a client discovers it, `/pilot` invokes the MAPS_L operating method. It is
 not another authority source and does not import MAPSL-specific permission
 into the target project.
 
 ---
-Development preview from [documentation revision f980c04457652abbaccd98a44c833fef7fac8358](https://github.com/BigCatMellow/MAPSL/tree/f980c04457652abbaccd98a44c833fef7fac8358). Publication does not authorize runtime cutover.
+Development preview from [documentation revision 985148e86fcdf605166fe75977923d9316d5da1d](https://github.com/BigCatMellow/MAPSL/tree/985148e86fcdf605166fe75977923d9316d5da1d). Publication does not authorize runtime cutover.

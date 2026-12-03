@@ -23,5 +23,6 @@
 - [Development and research](https://github.com/BigCatMellow/MAPSL/wiki/Development)
 - [Capability Status](https://github.com/BigCatMellow/MAPSL/wiki/Capability-Status)
 - [Evaluation and Controlled Improvement](https://github.com/BigCatMellow/MAPSL/wiki/Evaluation-and-Controlled-Improvement)
+- [Design History and Recovered Ideas](https://github.com/BigCatMellow/MAPSL/wiki/Design-History-and-Recovered-Ideas)
 
-[Contract](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/AGENTS.md) · [Current state](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/state/CURRENT.md) · [Roadmap](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/work/roadmaps/00-MASTER-MAPS-CAPABILITY-ROADMAP.md)
+[Contract](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/AGENTS.md) · [Current state](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/state/CURRENT.md) · [Roadmap](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/work/roadmaps/00-MASTER-MAPS-CAPABILITY-ROADMAP.md)

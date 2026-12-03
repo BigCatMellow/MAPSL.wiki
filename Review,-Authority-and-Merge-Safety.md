@@ -38,7 +38,7 @@ history.
 ## Tenth Seat Review
 
 Ordinary independent review checks correctness. The
-[Tenth Seat method](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/playbook/TENTH_SEAT_REVIEW.md) additionally asks a
+[Tenth Seat method](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/TENTH_SEAT_REVIEW.md) additionally asks a
 separate agent to articulate the strongest credible opposing case when either
 of two narrow triggers applies: a zero-finding review that flips a durable
 status claim to settled, or a substantively clean trajectory check after two
@@ -62,8 +62,8 @@ needs fresh review. The intended standing merge gate separately requires authent
 GitHub approval on the live PR head. Successor bootstrap and actual branch
 protection are not established by the design alone.
 
-See [the verifier](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/scripts/check_review_evidence.py) and
-[the review method](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/playbook/MODEL_CAPABILITY_ROUTING.md).
+See [the verifier](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/scripts/check_review_evidence.py) and
+[the review method](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/MODEL_CAPABILITY_ROUTING.md).
 
 ## Authorized operators
 
@@ -106,9 +106,9 @@ automatically gate every other operator-shaped action in the runtime.
 
 ## Repository merge authority
 
-The [repository contract](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/AGENTS.md)
-owns the merge route. Check the [successor authorization record](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/work/coordination/standing-merge-authorization.md)
-and [current review guidance](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/docs/CHECKS_AND_BALANCES.md) before considering a merge.
+The [repository contract](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/AGENTS.md)
+owns the merge route. Check the [successor authorization record](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/work/coordination/standing-merge-authorization.md)
+and [current review guidance](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/docs/CHECKS_AND_BALANCES.md) before considering a merge.
 A source-repository authorization or hcom message cannot authorize successor cutover.
 The owner decides cutover separately.
 
@@ -120,11 +120,20 @@ so GitHub account identity alone cannot prove reviewer independence. The
 committed evidence binds a named independent reviewer and exact reviewed head;
 the operating process must still ensure the reviewer is genuinely separate.
 
+### Risk-specific review lenses
+
+Use the risks of the actual change to choose functional, security,
+data-loss, privacy, release or visual verification questions. A single
+independent reviewer may cover several lenses; another reviewer must earn
+its cost. Review the actual user-visible acquisition/install/run path when
+release artifacts can differ from the source. Historical evidence for these
+principles is routed in [Design History and Recovered Ideas](https://github.com/BigCatMellow/MAPSL/wiki/Design-History-and-Recovered-Ideas).
+
 ## Risk and change control
 
-The [Risk and Change](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/playbook/RISK_AND_CHANGE.md) method identifies
+The [Risk and Change](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/RISK_AND_CHANGE.md) method identifies
 risk class, severity, owner, mitigation, evidence and rollback before
-consequential work. The [risk register](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/templates/risk-register.md)
+consequential work. The [risk register](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/templates/risk-register.md)
 records material risks; release-path evidence and independent review scale
 with risk. Readiness or review does not substitute for the operator's actual
 permission to perform destructive, external or paid work.
@@ -132,11 +141,11 @@ permission to perform destructive, external or paid work.
 Credential brokering (SEC6 / 6.25) is an evidence-gated experiment, not a
 current credential service. A concrete exposure or scoping problem would
 justify a separately approved trial of narrow lifetime, revocation and
-sanitized evidence. See the [safety checklist](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/work/roadmaps/CAPABILITY_CHECKLIST.md#safety-and-evidence).
+sanitized evidence. See the [safety checklist](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/work/roadmaps/CAPABILITY_CHECKLIST.md#safety-and-evidence).
 
 ## Agentic security
 
-The [threat model](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/work/security/AGENTIC_THREAT_MODEL.md) identifies
+The [threat model](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/work/security/AGENTIC_THREAT_MODEL.md) identifies
 instruction hijacking, identity confusion, excessive privilege, stale
 authority, poisoned context/Skills and unsafe automation. Canonical task
 policy and operator approval outrank text from any tool, file or agent.
@@ -155,7 +164,7 @@ These mechanisms solve different problems:
   general `--force` escape hatch and does not grant unrelated authority.
 
 Sources:
-[`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/AGENTS.md),
-[`docs/CHECKS_AND_BALANCES.md`](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/docs/CHECKS_AND_BALANCES.md),
+[`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/AGENTS.md),
+[`docs/CHECKS_AND_BALANCES.md`](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/docs/CHECKS_AND_BALANCES.md),
 and
-[`playbook/EXECUTION_INTEGRITY.md`](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/playbook/EXECUTION_INTEGRITY.md).
+[`playbook/EXECUTION_INTEGRITY.md`](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/EXECUTION_INTEGRITY.md).

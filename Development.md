@@ -1,9 +1,9 @@
 # Development
 
 MAPSL is a controlled successor migration, not a released product. The
-[migration plan](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/migration/PLAN.md) owns acceptance, the
-[master roadmap](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/work/roadmaps/00-MASTER-MAPS-CAPABILITY-ROADMAP.md)
-owns priorities, and [current state](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/state/CURRENT.md) owns the restart route.
+[migration plan](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/migration/PLAN.md) owns acceptance, the
+[master roadmap](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/work/roadmaps/00-MASTER-MAPS-CAPABILITY-ROADMAP.md)
+owns priorities, and [current state](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/state/CURRENT.md) owns the restart route.
 
 ## Repository snapshot — December 3, 2026
 
@@ -16,7 +16,7 @@ owns priorities, and [current state](https://github.com/BigCatMellow/MAPSL/blob/
 
 The batch adds scoped boundary validation, recovery compatibility, environment
 proof, governed lesson operations and harness configuration binding. The
-[framework completion record](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/work/tasks/framework-completion-orchestration.md#resume-here)
+[framework completion record](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/work/tasks/framework-completion-orchestration.md#resume-here)
 names component reviews and remaining tests. No check runs were returned for
 the integration head at inspection; that does not establish failure or success.
 
@@ -24,15 +24,15 @@ the integration head at inspection; that does not establish failure or success.
 
 The six outcome programs cover direction/continuity, reasoning/context,
 execution/reliability, safety/evidence, learning/evaluation and
-usability/portability. Read the [roadmap](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/work/roadmaps/00-MASTER-MAPS-CAPABILITY-ROADMAP.md#delivery-order)
+usability/portability. Read the [roadmap](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/work/roadmaps/00-MASTER-MAPS-CAPABILITY-ROADMAP.md#delivery-order)
 for dependency order, not a parallel wiki backlog.
 
 ## Research and development
 
-The [R&D report](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/work/research/2026-11-26-rd-status.md), updated November
+The [R&D report](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/work/research/2026-11-26-rd-status.md), updated November
 27, describes the preceding candidate. The
-[work-system study](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/work/research/2026-11-26-work-system-research.md)
-and [research router](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/work/research/README.md) route to underlying work.
+[work-system study](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/work/research/2026-11-26-work-system-research.md)
+and [research router](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/work/research/README.md) route to underlying work.
 
 Explicit-first Skill selection has measured strengths but misses synonym and
 fine-ambiguity cases. Semantic retrieval remains evaluation-only after failed
@@ -43,23 +43,29 @@ comparative benefit in autonomy, correctness, time or cost.
 
 For the full system loop, research areas, historical concept routes and
 unadopted inquiry work, see [Work System and Research](https://github.com/BigCatMellow/MAPSL/wiki/Work-System-and-Research).
-The [source catalog](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/playbook/SOURCE_CATALOG.md) and
-[history audit](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/migration/history-evidence.md) preserve older mechanisms
+The [source catalog](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/SOURCE_CATALOG.md) and
+[history audit](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/migration/history-evidence.md) preserve older mechanisms
 without implying they are current dependencies.
+
+The [design history and recovered ideas](https://github.com/BigCatMellow/MAPSL/wiki/Design-History-and-Recovered-Ideas)
+guide connects the historical architecture, source audit, future-ideas
+backlog and competitor research to their current owners. It also identifies
+unresolved historical evidence rather than silently converting it into
+finished capability claims.
 
 ## Where to verify
 
 | Question | Source |
 | --- | --- |
 | Live PR/CI | [Pull requests](https://github.com/BigCatMellow/MAPSL/pulls) and [Actions](https://github.com/BigCatMellow/MAPSL/actions) |
-| Capability proof and finish tests | [Checklist](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/work/roadmaps/CAPABILITY_CHECKLIST.md) |
-| Historical provenance | [Migration reconciliation](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/migration/reconciliation.md) |
-| Runtime implementation | [Runtime map](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/runtime/README.md#how-the-framework-connects) |
-| Cutover and bootstrap | [Checks and balances](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/docs/CHECKS_AND_BALANCES.md#successor-merge-controls) |
+| Capability proof and finish tests | [Checklist](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/work/roadmaps/CAPABILITY_CHECKLIST.md) |
+| Historical provenance | [Migration reconciliation](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/migration/reconciliation.md) |
+| Runtime implementation | [Runtime map](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/runtime/README.md#how-the-framework-connects) |
+| Cutover and bootstrap | [Checks and balances](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/docs/CHECKS_AND_BALANCES.md#successor-merge-controls) |
 
 Protected integration, trusted bootstrap, actual successor branch protection
 and owner cutover remain outstanding. The owner approved a separate
-[development-preview wiki publication](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/migration/PLAN.md#wiki-publication-before-cutover-owner-decision-2026-12-03)
+[development-preview wiki publication](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/migration/PLAN.md#wiki-publication-before-cutover-owner-decision-2026-12-03)
 on December 3. Publication is not runtime acceptance or merge authorization.
 
 Back to [Home](https://github.com/BigCatMellow/MAPSL/wiki/Home).

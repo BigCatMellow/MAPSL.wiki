@@ -39,7 +39,7 @@ duplicate backlog or extra authority layer is needed.
 
 ## How Spiderweb works
 
-The [Spiderweb Audit](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/playbook/SPIDERWEB_AUDIT.md) combines two passes.
+The [Spiderweb Audit](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/SPIDERWEB_AUDIT.md) combines two passes.
 
 1. **Deterministic scan:** inspect Markdown links, stable IDs and structured
    status cues for objective defects and relationship candidates.
@@ -78,9 +78,9 @@ The example is illustrative; it is not a reported project incident.
 
 | Mechanism | Question it answers | Canonical owner |
 | --- | --- | --- |
-| Spiderweb | Can a fresh agent recover surrounding meaning and relationships? | [Spiderweb Audit](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/playbook/SPIDERWEB_AUDIT.md) |
-| Information Lifecycle | Is this record active, superseded or archived, and what should still be retained? | [Information Lifecycle](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/playbook/INFORMATION_LIFECYCLE.md) |
-| Digital Fungus | How expensive and reliable are the routes through the information corpus? | [Routing maintenance](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/playbook/INFORMATION_LIFECYCLE.md#information-routing-maintenance-pass) and [analyzer](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/tools/digital_fungus.py) |
+| Spiderweb | Can a fresh agent recover surrounding meaning and relationships? | [Spiderweb Audit](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/SPIDERWEB_AUDIT.md) |
+| Information Lifecycle | Is this record active, superseded or archived, and what should still be retained? | [Information Lifecycle](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/INFORMATION_LIFECYCLE.md) |
+| Digital Fungus | How expensive and reliable are the routes through the information corpus? | [Routing maintenance](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/INFORMATION_LIFECYCLE.md#information-routing-maintenance-pass) and [analyzer](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/tools/digital_fungus.py) |
 
 Digital Fungus is a read-only route-cost analyzer. It reports graph and
 navigation signals and estimates reading cost using a rough token proxy.
@@ -88,7 +88,7 @@ It does not establish relevance or authority. Use the information-routing
 maintenance pass when real navigation friction warrants it, not as a routine
 cleanup ritual.
 
-Information Classes is a separate concern: [Information Classes](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/playbook/INFORMATION_CLASSES.md)
+Information Classes is a separate concern: [Information Classes](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/INFORMATION_CLASSES.md)
 distinguishes authority, task context, factual knowledge, guidance, tools and
 other information types. Connection does not make a source trustworthy.
 
@@ -115,7 +115,7 @@ python3 tools/digital_fungus.py --root .
 The Spiderweb scanner is advisory by default. Its optional fail-on-broken
 mode covers objective structural findings, not every advisory candidate.
 See [tool details](https://github.com/BigCatMellow/MAPSL/wiki/Operator-and-Developer-Tools#spiderweb-information-integrity-checks)
-and the [scanner source](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/scripts/check_spiderweb.py).
+and the [scanner source](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/scripts/check_spiderweb.py).
 
 ## How it connects to other methods
 
@@ -140,3 +140,12 @@ gaps, historical files opened and unsupported relationships invented.
 
 The purpose is **recoverable meaning**, not link count. Do not connect
 everything to everything, fabricate links, or reopen work for graph density.
+
+## Beyond link integrity: system adherence
+
+The historical bounded system-adherence audit asked whether a mechanism
+was complete, connected and actually used. That is distinct from Spiderweb's
+relationship check. Retain the audit shape when a large integration or
+migration makes the difference material; do not install a permanent
+process-policing role. Findings route to existing owners and verification.
+See [Design History and Recovered Ideas](https://github.com/BigCatMellow/MAPSL/wiki/Design-History-and-Recovered-Ideas).
