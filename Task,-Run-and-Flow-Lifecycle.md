@@ -29,7 +29,7 @@ the parent roadmap is complete. The orchestration operator reconciles the child
 result and continues with the next eligible work inside the approved scope.
 
 Canonical lifecycle details live in
-[`playbook/TASK_LIFECYCLE.md`](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/playbook/TASK_LIFECYCLE.md).
+[`playbook/TASK_LIFECYCLE.md`](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/playbook/TASK_LIFECYCLE.md).
 
 ## Task contract and AGI readiness
 
@@ -45,7 +45,7 @@ guessing and prove success. It is different from run binding:
   worktree, and limits did this attempt receive?
 
 AGI means **Agent-Grade Instructions**, not artificial general intelligence.
-The [AGI Standard](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/playbook/AGI_STANDARD.md) specifies ten core fields,
+The [AGI Standard](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/playbook/AGI_STANDARD.md) specifies ten core fields,
 conditional extensions and fresh-agent checks. A request compiler converts
 human intent and live evidence into those existing fields without expanding
 permission. See [Work System and Research](https://github.com/BigCatMellow/MAPSL/wiki/Work-System-and-Research#request-compilation-and-agi).
@@ -92,7 +92,7 @@ submission and independent review using local fixtures.
 The November 30 integration batch adds opt-in submit/review-start validation
 against the recorded EnvironmentSpec. Enforced non-PASSED results refuse the
 transition; advisory results are recorded without refusal. See
-[boundary validation](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/runtime/README.md#boundary-validation) and
+[boundary validation](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/runtime/README.md#boundary-validation) and
 [Development](https://github.com/BigCatMellow/MAPSL/wiki/Development) for acceptance limits.
 
 ## Review-subject freshness
@@ -140,4 +140,4 @@ evidence; the reviewer/operator must still judge those gaps. The flow does not
 create a separate universal `RELEASED` task state.
 
 Source: current CLI and
-[`CAPABILITY_CHECKLIST.md`](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/work/roadmaps/CAPABILITY_CHECKLIST.md).
+[`CAPABILITY_CHECKLIST.md`](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/work/roadmaps/CAPABILITY_CHECKLIST.md).

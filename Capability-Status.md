@@ -1,6 +1,6 @@
 # Capability Status
 
-The [capability checklist](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/work/roadmaps/CAPABILITY_CHECKLIST.md) owns
+The [capability checklist](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/work/roadmaps/CAPABILITY_CHECKLIST.md) owns
 source-reported status, successor evidence, next action and finish test.
 The wiki is an orientation surface, not another mutable backlog.
 
@@ -31,12 +31,37 @@ ahead of PR #2 and integrated verification/review remains outstanding.
 | Learning | Governed lesson decisions exercised; authenticated identity and ordinary harness configuration wiring open. |
 | Portability | Disposable Linux setup tested; external target/comparative work needs separate authority and proof. |
 
-Navigate to the checklist's [direction](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/work/roadmaps/CAPABILITY_CHECKLIST.md#direction-and-continuity),
-[execution](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/work/roadmaps/CAPABILITY_CHECKLIST.md#execution-and-reliability),
-[safety](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/work/roadmaps/CAPABILITY_CHECKLIST.md#safety-and-evidence),
-[reasoning](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/work/roadmaps/CAPABILITY_CHECKLIST.md#reasoning-and-context),
-[learning](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/work/roadmaps/CAPABILITY_CHECKLIST.md#learning-and-evaluation)
-or [portability](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/work/roadmaps/CAPABILITY_CHECKLIST.md#usability-and-portability)
+Navigate to the checklist's [direction](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/work/roadmaps/CAPABILITY_CHECKLIST.md#direction-and-continuity),
+[execution](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/work/roadmaps/CAPABILITY_CHECKLIST.md#execution-and-reliability),
+[safety](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/work/roadmaps/CAPABILITY_CHECKLIST.md#safety-and-evidence),
+[reasoning](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/work/roadmaps/CAPABILITY_CHECKLIST.md#reasoning-and-context),
+[learning](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/work/roadmaps/CAPABILITY_CHECKLIST.md#learning-and-evaluation)
+or [portability](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/work/roadmaps/CAPABILITY_CHECKLIST.md#usability-and-portability)
 group. Check exact revision and actual caller before relying on a capability.
 
 Back to [Home](https://github.com/BigCatMellow/MAPSL/wiki/Home). See [Development](https://github.com/BigCatMellow/MAPSL/wiki/Development) for branch status.
+
+## Complete capability navigation
+
+Every checklist ID has a route to its explanatory wiki page. The canonical
+checklist remains the owner of status, evidence, finish tests and triggers;
+this table deliberately does not maintain a second status ledger. Shared
+IDs refer to overlapping capabilities, not separate implementation projects.
+
+| Checklist IDs | Concepts | Wiki route |
+| --- | --- | --- |
+| `6.1`, `6.21` | Task ownership and deterministic lifecycle | [Explanation](https://github.com/BigCatMellow/MAPSL/wiki/Task%2C-Run-and-Flow-Lifecycle) |
+| `6.7`, `6.19`, `6.20` | Waits, helper continuity, advisory stall detection | [Explanation](https://github.com/BigCatMellow/MAPSL/wiki/Orchestration-and-Worker-Routing) |
+| `6.34` | Parent goals and conditional mission object | [Explanation](https://github.com/BigCatMellow/MAPSL/wiki/Work-System-and-Research) |
+| `H1`, `H2`, `H3`, `H5`, `H6`, `6.2`, `6.3`, `6.4`, `6.6`, `6.15` | Harness, ACI, Hooks, lineage, compute separation | [Explanation](https://github.com/BigCatMellow/MAPSL/wiki/Runtime-Architecture-and-Controls) |
+| `H4`, `E4`, `6.5` | Validation boundaries and evidence tiers | [Explanation](https://github.com/BigCatMellow/MAPSL/wiki/Runtime-Architecture-and-Controls) |
+| `E1`, `E2`, `E3`, `6.13`, `6.14` | Environment specification, fingerprint, run binding | [Explanation](https://github.com/BigCatMellow/MAPSL/wiki/Runtime-Architecture-and-Controls) |
+| `E5`, `E6`, `6.16` | Recovery compatibility and isolation | [Explanation](https://github.com/BigCatMellow/MAPSL/wiki/Execution%2C-Recovery-and-Worktrees) |
+| `E7`, `6.17` | Conditional environment reconstruction experiments | [Explanation](https://github.com/BigCatMellow/MAPSL/wiki/Evaluation-and-Controlled-Improvement) |
+| `SEC1`, `SEC2`, `SEC3`, `SEC4`, `SEC6`, `SEC7`, `6.18`, `6.23`, `6.24`, `6.25` | Threats, enforcement, review and conditional credential brokering | [Explanation](https://github.com/BigCatMellow/MAPSL/wiki/Review%2C-Authority-and-Merge-Safety) |
+| `SEC5`, `6.22` | Memory trust and scoped learning security | [Explanation](https://github.com/BigCatMellow/MAPSL/wiki/Context%2C-Memory%2C-Skills-and-Capabilities) |
+| `6.26`, `L1`, `L6` | Run Records and harness identity | [Explanation](https://github.com/BigCatMellow/MAPSL/wiki/Runtime-Architecture-and-Controls) |
+| `S1`, `S2`, `S3`, `S4`, `S5`, `S6`, `S7`, `6.8`, `6.9`, `6.10`, `6.11`, `6.12`, `6.33` | Information classes, Skills, context budgets, conditional retrieval/packs | [Explanation](https://github.com/BigCatMellow/MAPSL/wiki/Context%2C-Memory%2C-Skills-and-Capabilities) |
+| `L2`, `L5`, `6.27`, `6.28`, `6.30` | Incidents, regression cases and governed lessons | [Explanation](https://github.com/BigCatMellow/MAPSL/wiki/Emergence%2C-Triage-and-Learning) |
+| `L3`, `L4`, `L7`, `L8`, `L9`, `6.29`, `6.31`, `6.32` | Evaluation, experiments and conditional refinement/forking | [Explanation](https://github.com/BigCatMellow/MAPSL/wiki/Evaluation-and-Controlled-Improvement) |
+| `D0`, `D1`, `D2a`, `D2b`, `D2c`, `D3`, `D4`, `D5`, `D6`, `6.35` | Portable setup, pilots and conditional extensions | [Explanation](https://github.com/BigCatMellow/MAPSL/wiki/Operator-and-Developer-Tools) |

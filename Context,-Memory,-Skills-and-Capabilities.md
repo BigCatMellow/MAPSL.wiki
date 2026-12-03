@@ -6,6 +6,16 @@ record from becoming authority merely because it was retrieved or remembered.
 
 Back to [Home](https://github.com/BigCatMellow/MAPSL/wiki/Home). For durable record relationships and knowledge retrieval across sessions, see [Spiderweb and Information Architecture](https://github.com/BigCatMellow/MAPSL/wiki/Spiderweb-and-Information-Architecture).
 
+## Seven kinds of information
+
+The [Information Classes](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/playbook/INFORMATION_CLASSES.md) method
+distinguishes authority/invariants, task context, fact/knowledge, reusable
+Skills/procedures, deterministic flows, tools/capabilities and examples.
+These differ from lifecycle status (active, retired, archived) and from trust
+admission (LOAD, WITHHOLD, DENY). A tool is an ability; a Skill explains how
+to use it; neither grants permission. A flow is a mature routine sequence
+rather than a new authority class. An example is evidence or illustration.
+
 ## Context plans
 
 `maps context TASK --repo-root PATH` builds a disposable, read-only plan. It
@@ -94,7 +104,7 @@ claim.
 The source had not closed 6.22. The November 30 candidate records scoped
 VERIFIED evidence: the real guarded send seam is exercised with fake transport;
 the provenance-denial branch requires injected mis-assembly. This is not a
-live-provider delivery proof. See [tests](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/tests/test_sec5_learning_operator_route.py).
+live-provider delivery proof. See [tests](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/tests/test_sec5_learning_operator_route.py).
 
 ## Skill discovery and progressive loading
 
@@ -180,8 +190,21 @@ Limits that should not be overstated:
 Capability 6.24 therefore remains **FINISH** in the successor checklist.
 
 Sources: current
-[`runtime/context_builder.py`](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/runtime/context_builder.py),
-[`runtime/context_delivery.py`](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/runtime/context_delivery.py),
-[`runtime/skills/`](https://github.com/BigCatMellow/MAPSL/tree/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/runtime/skills),
+[`runtime/context_builder.py`](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/runtime/context_builder.py),
+[`runtime/context_delivery.py`](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/runtime/context_delivery.py),
+[`runtime/skills/`](https://github.com/BigCatMellow/MAPSL/tree/f980c04457652abbaccd98a44c833fef7fac8358/runtime/skills),
 and the
-[`capability checklist`](https://github.com/BigCatMellow/MAPSL/blob/23aa55db5560f5806922ff89ae0fcea0a46c5a2f/work/roadmaps/CAPABILITY_CHECKLIST.md).
+[`capability checklist`](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/work/roadmaps/CAPABILITY_CHECKLIST.md).
+
+## Context budgets and Capability Packs
+
+Progressive loading saves context only if required authority, inputs and
+evidence remain available. The context-budget capability 6.11 is FINISH in
+the inspected checklist; do not infer a universal token-budget guard from
+existing selection and run-budget code.
+
+Capability Packs (S7 / 6.12) would bundle existing Skill, tool, Hook and
+environment definitions under a versioned reference. They are conditional,
+not an implemented requirement. Reopen only for observed repeated setup
+friction and demonstrate advantage over separate definitions without new
+authority. See the [reasoning/context checklist](https://github.com/BigCatMellow/MAPSL/blob/f980c04457652abbaccd98a44c833fef7fac8358/work/roadmaps/CAPABILITY_CHECKLIST.md#reasoning-and-context).
