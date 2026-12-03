@@ -29,7 +29,7 @@ the parent roadmap is complete. The orchestration operator reconciles the child
 result and continues with the next eligible work inside the approved scope.
 
 Canonical lifecycle details live in
-[`playbook/TASK_LIFECYCLE.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/playbook/TASK_LIFECYCLE.md).
+[`playbook/TASK_LIFECYCLE.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/playbook/TASK_LIFECYCLE.md).
 
 ## Task contract and AGI readiness
 
@@ -86,7 +86,7 @@ submission and independent review using local fixtures.
 The November 30 integration batch adds opt-in submit/review-start validation
 against the recorded EnvironmentSpec. Enforced non-PASSED results refuse the
 transition; advisory results are recorded without refusal. See
-[boundary validation](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/runtime/README.md#boundary-validation) and
+[boundary validation](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/runtime/README.md#boundary-validation) and
 [Development](https://github.com/BigCatMellow/MAPSL/wiki/Development) for acceptance limits.
 
 ## Review-subject freshness
@@ -134,4 +134,4 @@ evidence; the reviewer/operator must still judge those gaps. The flow does not
 create a separate universal `RELEASED` task state.
 
 Source: current CLI and
-[`CAPABILITY_CHECKLIST.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/work/roadmaps/CAPABILITY_CHECKLIST.md).
+[`CAPABILITY_CHECKLIST.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/work/roadmaps/CAPABILITY_CHECKLIST.md).

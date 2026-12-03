@@ -131,5 +131,5 @@ the live evidence required to call the wider capability complete. See
   authority.
 
 Authoritative overview:
-[`README.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/README.md) and
-[`playbook/CONTROL_PLANE.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/playbook/CONTROL_PLANE.md).
+[`README.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/README.md) and
+[`playbook/CONTROL_PLANE.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/playbook/CONTROL_PLANE.md).

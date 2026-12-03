@@ -152,11 +152,11 @@ Promotion/retirement fail closed before operator registry genesis and require
 an authorized supplied actor inside the transaction after genesis. Guidance
 is scoped and freshness-aware; it cannot override policy. The registry does
 not authenticate the process/person supplying the actor ID. See
-[learning route evidence](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/work/tasks/sec5-learning-operator-route.md) and
+[learning route evidence](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/work/tasks/sec5-learning-operator-route.md) and
 [operator limits](https://github.com/BigCatMellow/MAPSL/wiki/Review%2C-Authority-and-Merge-Safety#authorized-operators).
 
 Sources:
-[`playbook/EMERGENCE.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/playbook/EMERGENCE.md),
-[`playbook/REPAIR_AND_LEARNING.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/playbook/REPAIR_AND_LEARNING.md),
+[`playbook/EMERGENCE.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/playbook/EMERGENCE.md),
+[`playbook/REPAIR_AND_LEARNING.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/playbook/REPAIR_AND_LEARNING.md),
 and
-[`tools/triage_status.py`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/tools/triage_status.py).
+[`tools/triage_status.py`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/tools/triage_status.py).

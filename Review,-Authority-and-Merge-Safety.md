@@ -48,8 +48,8 @@ needs fresh review. The intended standing merge gate separately requires authent
 GitHub approval on the live PR head. Successor bootstrap and actual branch
 protection are not established by the design alone.
 
-See [the verifier](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/scripts/check_review_evidence.py) and
-[the review method](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/playbook/MODEL_CAPABILITY_ROUTING.md).
+See [the verifier](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/scripts/check_review_evidence.py) and
+[the review method](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/playbook/MODEL_CAPABILITY_ROUTING.md).
 
 ## Authorized operators
 
@@ -92,9 +92,9 @@ automatically gate every other operator-shaped action in the runtime.
 
 ## Repository merge authority
 
-The [repository contract](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/AGENTS.md)
-owns the merge route. Check the [successor authorization record](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/work/coordination/standing-merge-authorization.md)
-and [current review guidance](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/docs/CHECKS_AND_BALANCES.md) before considering a merge.
+The [repository contract](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/AGENTS.md)
+owns the merge route. Check the [successor authorization record](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/work/coordination/standing-merge-authorization.md)
+and [current review guidance](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/docs/CHECKS_AND_BALANCES.md) before considering a merge.
 A source-repository authorization or hcom message cannot authorize successor cutover.
 The owner decides cutover separately.
 
@@ -117,7 +117,7 @@ These mechanisms solve different problems:
   general `--force` escape hatch and does not grant unrelated authority.
 
 Sources:
-[`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/AGENTS.md),
-[`docs/CHECKS_AND_BALANCES.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/docs/CHECKS_AND_BALANCES.md),
+[`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/AGENTS.md),
+[`docs/CHECKS_AND_BALANCES.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/docs/CHECKS_AND_BALANCES.md),
 and
-[`playbook/EXECUTION_INTEGRITY.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/playbook/EXECUTION_INTEGRITY.md).
+[`playbook/EXECUTION_INTEGRITY.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/playbook/EXECUTION_INTEGRITY.md).

@@ -6,6 +6,7 @@
 - [First Task Walkthrough](https://github.com/BigCatMellow/MAPSL/wiki/First-Task-Walkthrough)
 - [THINK and PLAN](https://github.com/BigCatMellow/MAPSL/wiki/Methods-and-Protocols#think-and-plan)
 - [Methods and Protocols](https://github.com/BigCatMellow/MAPSL/wiki/Methods-and-Protocols)
+- [Spiderweb and Information Architecture](https://github.com/BigCatMellow/MAPSL/wiki/Spiderweb-and-Information-Architecture)
 
 **How it works**
 - [Task, Run and Flow Lifecycle](https://github.com/BigCatMellow/MAPSL/wiki/Task%2C-Run-and-Flow-Lifecycle)
@@ -19,4 +20,4 @@
 - [Development and research](https://github.com/BigCatMellow/MAPSL/wiki/Development)
 - [Capability Status](https://github.com/BigCatMellow/MAPSL/wiki/Capability-Status)
 
-[Contract](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/AGENTS.md) · [Current state](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/state/CURRENT.md) · [Roadmap](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/work/roadmaps/00-MASTER-MAPS-CAPABILITY-ROADMAP.md)
+[Contract](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/AGENTS.md) · [Current state](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/state/CURRENT.md) · [Roadmap](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/work/roadmaps/00-MASTER-MAPS-CAPABILITY-ROADMAP.md)

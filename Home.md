@@ -9,7 +9,7 @@ interface.
 This Wiki is the **orientation surface for a fresh agent** and an explanation
 layer. It is **not an authority store** or a source of live task state. For work
 in this repository, current
-[`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/AGENTS.md),
+[`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/AGENTS.md),
 approved roadmap/task scope, runtime state, merged code/tests, and current
 GitHub evidence take precedence.
 
@@ -18,14 +18,15 @@ GitHub evidence take precedence.
 ## Start here
 
 - New to the system: [What MAPS_L Is](https://github.com/BigCatMellow/MAPSL/wiki/What-MAPS_L-Is)
+- Keeping project knowledge connected: [Spiderweb and Information Architecture](https://github.com/BigCatMellow/MAPSL/wiki/Spiderweb-and-Information-Architecture)
 - Reasoning and planning: [THINK and PLAN](https://github.com/BigCatMellow/MAPSL/wiki/Methods-and-Protocols#think-and-plan)
-- Implementation: [Runtime component map](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/runtime/README.md#how-the-framework-connects)
+- Implementation: [Runtime component map](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/runtime/README.md#how-the-framework-connects)
 - Need to understand the method/protocol structure: [Methods and Protocols](https://github.com/BigCatMellow/MAPSL/wiki/Methods-and-Protocols)
 - Want a practical example: [First Task Walkthrough](https://github.com/BigCatMellow/MAPSL/wiki/First-Task-Walkthrough)
 - Need current development status: [Development](https://github.com/BigCatMellow/MAPSL/wiki/Development)
 - Need to know whether a capability is actually complete: [Capability Status](https://github.com/BigCatMellow/MAPSL/wiki/Capability-Status)
 - Working in this repository: follow
-  [`docs/FIRST_RUN.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/docs/FIRST_RUN.md)
+  [`docs/FIRST_RUN.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/docs/FIRST_RUN.md)
 
 The normal repository reading budget is:
 
@@ -84,13 +85,14 @@ verification failure mode.
   release checks, and the mandatory merge route
 - [Emergence, Triage and Learning](https://github.com/BigCatMellow/MAPSL/wiki/Emergence%2C-Triage-and-Learning) — cross-root synthesis, improvement
   capture, recurrence handling, and frozen regression cases
-- [Operator and Developer Tools](https://github.com/BigCatMellow/MAPSL/wiki/Operator-and-Developer-Tools) — installation, tests, housekeeping,
-  Spiderweb, and common operator surfaces
+- [Spiderweb and Information Architecture](https://github.com/BigCatMellow/MAPSL/wiki/Spiderweb-and-Information-Architecture) — meaningful relationships, lifecycle, provenance, and retrieval cost
+- [Operator and Developer Tools](https://github.com/BigCatMellow/MAPSL/wiki/Operator-and-Developer-Tools) — installation, tests, housekeeping and common operator surfaces
 
 ## Rules that prevent common failures
 
 - Capability is not permission.
 - Evidence outranks prose, summaries, and confidence.
+- Forward-relevant knowledge should have meaningful relationships, not become isolated or duplicated. See [Spiderweb](https://github.com/BigCatMellow/MAPSL/wiki/Spiderweb-and-Information-Architecture).
 - SQLite owns mutable task truth; Markdown records human-readable intent and
   evidence. Do not maintain a second hand-edited task database.
 - LangGraph recommends routes; it does not create scope or authority.
@@ -105,10 +107,10 @@ verification failure mode.
 ## Optional `/pilot` entry point
 
 The repository includes a thin Agent Skill at
-[`/.claude/skills/pilot/SKILL.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/.claude/skills/pilot/SKILL.md).
+[`/.claude/skills/pilot/SKILL.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/.claude/skills/pilot/SKILL.md).
 When a client discovers it, `/pilot` invokes the MAPS_L operating method. It is
 not another authority source and does not import MAPSL-specific permission
 into the target project.
 
 ---
-Development preview from [documentation revision e910287d0d2e10ca8299ab0bb9dbc6098daa499e](https://github.com/BigCatMellow/MAPSL/tree/e910287d0d2e10ca8299ab0bb9dbc6098daa499e). Publication does not authorize runtime cutover.
+Development preview from [documentation revision 2ba3f76fc11095119387547d3fbc6ba270206544](https://github.com/BigCatMellow/MAPSL/tree/2ba3f76fc11095119387547d3fbc6ba270206544). Publication does not authorize runtime cutover.

@@ -25,9 +25,9 @@ What would require fresh human reauthorization?
 
 If the target project has local agent instructions, read them. If working inside
 MAPSL, the canonical entry route is
-[`docs/FIRST_RUN.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/docs/FIRST_RUN.md)
+[`docs/FIRST_RUN.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/docs/FIRST_RUN.md)
 and the sole repository-wide contract is
-[`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/AGENTS.md).
+[`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/AGENTS.md).
 
 Do not transplant MAPSL-specific permissions into another repository.
 
@@ -55,7 +55,7 @@ next.
 ## Step 2 — Define DONE and shape the work
 
 If the project spans sessions, multiple tasks, or multiple agents, first use
-[`PROJECT_BOOTSTRAP.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/playbook/PROJECT_BOOTSTRAP.md)
+[`PROJECT_BOOTSTRAP.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/playbook/PROJECT_BOOTSTRAP.md)
 to inspect reality, define the parent DONE condition, plan backward, build the
 working roadmap, and identify the first wave. Do not jump straight into isolated
 child tasks without a coherent parent destination.
@@ -79,9 +79,9 @@ FAILURE / RECOVERY / ESCALATION
 ```
 
 Inside MAPSL, the canonical template is
-[`templates/task.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/templates/task.md)
+[`templates/task.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/templates/task.md)
 and consequential work must be `AGI READY` under
-[`playbook/AGI_STANDARD.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/playbook/AGI_STANDARD.md).
+[`playbook/AGI_STANDARD.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/playbook/AGI_STANDARD.md).
 
 The purpose is not longer prompts. It is removing consequential ambiguity.
 
@@ -90,6 +90,8 @@ The purpose is not longer prompts. It is removing consequential ambiguity.
 Use [THINK](https://github.com/BigCatMellow/MAPSL/wiki/Methods-and-Protocols#think-and-plan) if the frame is uncertain;
 use PLAN only to the useful horizon. A broken report may need reproduction,
 a bounded fix and an output check rather than a multi-agent project.
+
+Before durable work proceeds, connect the task to its parent outcome, relevant decisions and evidence. At a meaningful handoff or work-arc boundary, [Spiderweb](https://github.com/BigCatMellow/MAPSL/wiki/Spiderweb-and-Information-Architecture) helps recover missing relationships without inventing dependencies.
 
 ## Step 3 — Choose the smallest useful operating depth
 
@@ -264,10 +266,10 @@ If those answers are unclear, the orchestration state is not yet healthy.
 Do not rely on this wiki for repo-specific commands or current queue state.
 Follow the live repo:
 
-- [`docs/FIRST_RUN.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/docs/FIRST_RUN.md)
-- [`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/AGENTS.md)
-- [`playbook/INDEX.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/playbook/INDEX.md)
-- [`docs/CHECKS_AND_BALANCES.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/docs/CHECKS_AND_BALANCES.md)
+- [`docs/FIRST_RUN.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/docs/FIRST_RUN.md)
+- [`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/AGENTS.md)
+- [`playbook/INDEX.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/playbook/INDEX.md)
+- [`docs/CHECKS_AND_BALANCES.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/docs/CHECKS_AND_BALANCES.md)
 - live GitHub/CI and the active roadmap/task
 
 Repository mechanics change faster than this orientation page. The linked live

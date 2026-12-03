@@ -45,7 +45,7 @@ The ordinary `maps claim` piggyback does not enable these opt-in enforcement
 paths. The November 30 candidate defers contracted incidents without an inspected
 checkout; incompatible, drifted or unknown environment results block resume
 without consuming a transient attempt. Compatible cases continue through
-existing gates. See [recovery compatibility](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/runtime/recovery/README.md#environment-compatibility-before-resume).
+existing gates. See [recovery compatibility](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/runtime/recovery/README.md#environment-compatibility-before-resume).
 This is scoped fixture evidence, not live-provider integration proof.
 
 ## Canonical denial and lease expiry
@@ -63,7 +63,7 @@ the denial result into a successful recovery.
 An expired task lease is repaired through claim recovery under the manifest's
 original worker identity. `maps heartbeat` cannot revive an already expired
 lease. See
-[`docs/CONTROL_PLANE_SETUP.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/docs/CONTROL_PLANE_SETUP.md)
+[`docs/CONTROL_PLANE_SETUP.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/docs/CONTROL_PLANE_SETUP.md)
 for the current operator runbook.
 
 ## Stopped and tagged hcom sessions
@@ -126,7 +126,7 @@ branch. The worktree prevents one agent from switching, cleaning, or resetting
 another lane's checkout. It does not grant merge authority.
 
 The procedural owner is
-[`playbook/WORKTREE_ISOLATION.md`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/playbook/WORKTREE_ISOLATION.md).
+[`playbook/WORKTREE_ISOLATION.md`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/playbook/WORKTREE_ISOLATION.md).
 Do not duplicate its command recipe here.
 
 ## Still incomplete
@@ -141,7 +141,7 @@ Do not duplicate its command recipe here.
 - Snapshot/rehydration support is not implemented.
 
 Sources: current
-[`runtime/recovery/`](https://github.com/BigCatMellow/MAPSL/tree/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/runtime/recovery),
-[`CanonicalRunGuard`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/runtime/policy/harness_guard.py),
+[`runtime/recovery/`](https://github.com/BigCatMellow/MAPSL/tree/2ba3f76fc11095119387547d3fbc6ba270206544/runtime/recovery),
+[`CanonicalRunGuard`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/runtime/policy/harness_guard.py),
 and the
-[`capability checklist`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/work/roadmaps/CAPABILITY_CHECKLIST.md).
+[`capability checklist`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/work/roadmaps/CAPABILITY_CHECKLIST.md).

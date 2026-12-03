@@ -4,7 +4,7 @@ MAPS_L treats context selection, memory trust, Skill loading, and actual
 delivery as separate decisions. That separation prevents a useful-looking
 record from becoming authority merely because it was retrieved or remembered.
 
-Back to [Home](https://github.com/BigCatMellow/MAPSL/wiki/Home).
+Back to [Home](https://github.com/BigCatMellow/MAPSL/wiki/Home). For durable record relationships and knowledge retrieval across sessions, see [Spiderweb and Information Architecture](https://github.com/BigCatMellow/MAPSL/wiki/Spiderweb-and-Information-Architecture).
 
 ## Context plans
 
@@ -94,7 +94,7 @@ claim.
 The source had not closed 6.22. The November 30 candidate records scoped
 VERIFIED evidence: the real guarded send seam is exercised with fake transport;
 the provenance-denial branch requires injected mis-assembly. This is not a
-live-provider delivery proof. See [tests](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/tests/test_sec5_learning_operator_route.py).
+live-provider delivery proof. See [tests](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/tests/test_sec5_learning_operator_route.py).
 
 ## Skill discovery and progressive loading
 
@@ -180,8 +180,8 @@ Limits that should not be overstated:
 Capability 6.24 therefore remains **FINISH** in the successor checklist.
 
 Sources: current
-[`runtime/context_builder.py`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/runtime/context_builder.py),
-[`runtime/context_delivery.py`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/runtime/context_delivery.py),
-[`runtime/skills/`](https://github.com/BigCatMellow/MAPSL/tree/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/runtime/skills),
+[`runtime/context_builder.py`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/runtime/context_builder.py),
+[`runtime/context_delivery.py`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/runtime/context_delivery.py),
+[`runtime/skills/`](https://github.com/BigCatMellow/MAPSL/tree/2ba3f76fc11095119387547d3fbc6ba270206544/runtime/skills),
 and the
-[`capability checklist`](https://github.com/BigCatMellow/MAPSL/blob/e910287d0d2e10ca8299ab0bb9dbc6098daa499e/work/roadmaps/CAPABILITY_CHECKLIST.md).
+[`capability checklist`](https://github.com/BigCatMellow/MAPSL/blob/2ba3f76fc11095119387547d3fbc6ba270206544/work/roadmaps/CAPABILITY_CHECKLIST.md).
