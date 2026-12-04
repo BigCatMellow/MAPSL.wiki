@@ -3,12 +3,12 @@
 MAPS_L has many procedures, but they do not all carry the same authority.
 
 This page is **orientation only**, not another operating contract. Current
-[`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/AGENTS.md),
+[`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/AGENTS.md),
 approved project/roadmap/task scope, canonical runtime/task state, and direct
 evidence remain stronger.
 
 The canonical reusable-method router is
-[`playbook/INDEX.md`](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/INDEX.md).
+[`playbook/INDEX.md`](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/INDEX.md).
 Use its **Route by situation** table rather than treating this wiki page as a
 second method catalog.
 
@@ -34,24 +34,39 @@ These native methods do not require another system or planning ledger.
 
 | Method | Purpose | Trigger |
 | --- | --- | --- |
-| [THINK](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/DECISIONS_AND_SAFETY.md#think--reasoning-and-judgment) | Test the frame, competing explanations, alternatives and counterexamples. | Material ambiguity, competing evidence or a failing strategy. |
-| [PLAN](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/PROJECT_BOOTSTRAP.md#plan--proportional-adaptive-planning) | Define observable DONE and near-term executable work; adapt to evidence. | Durable project, material plan change or a real dependency/readiness gap. |
+| [THINK](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/DECISIONS_AND_SAFETY.md#think--reasoning-and-judgment) | Test the frame, competing explanations, alternatives and counterexamples. | Material ambiguity, competing evidence or a failing strategy. |
+| [PLAN](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/PROJECT_BOOTSTRAP.md#plan--proportional-adaptive-planning) | Define observable DONE and near-term executable work; adapt to evidence. | Durable project, material plan change or a real dependency/readiness gap. |
 
 For example, when a migration test fails, THINK distinguishes a missing
 dependency from a regression or invalid assumption. PLAN determines what that
 evidence changes about the next eligible action. If the fix is obvious,
 direct work is sufficient. Neither method grants permission.
 
+THINK: execute directly if the next safe action is clear; otherwise separate
+observations and plausible explanations and seek the smallest discriminating
+test. Challenge consequential confidence with a real counterexample; reframe
+when repeated material failures indicate a shared false assumption. Stop
+reasoning when another step will not change the authorized action. Record
+chosen/rejected material alternatives, assumptions, decisive evidence and
+reversal conditions.
+
+PLAN: make DONE and final proof precise, current phase detailed enough for
+dependencies, first wave owned and testable, later phases directional. State
+expected observations for consequential steps. A failed validation may require
+local DO recovery, reshaping, research, reprioritization or THINK reframing.
+Speculative alternatives are not live tasks. Dynamic method routing and shallow
+multi-branch search were not justified as defaults.
+
 PLAN continues through steering, task lifecycle and trajectory checks.
-[Research](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/RESEARCH.md) supplies evidence; [Emergence](https://github.com/BigCatMellow/MAPSL/wiki/Emergence%2C-Triage-and-Learning)
+[Research](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/RESEARCH.md) supplies evidence; [Emergence](https://github.com/BigCatMellow/MAPSL/wiki/Emergence%2C-Triage-and-Learning)
 surfaces improvement candidates, not authorization. The
-[native method router](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/INDEX.md#native-think-and-plan-routes)
+[native method router](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/INDEX.md#native-think-and-plan-routes)
 owns the operating routes and historical provenance.
 
 ## Choosing a method
 
 Start with the concern, then use the one trigger row in the
-[playbook index](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/INDEX.md)
+[playbook index](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/INDEX.md)
 that matches it.
 
 ### Method map
@@ -60,30 +75,30 @@ The following routes cover the candidate's 24 playbook owners. THINK and PLAN ar
 
 | Situation | Canonical method |
 | --- | --- |
-| Frame a durable project | [Project Bootstrap](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/PROJECT_BOOTSTRAP.md) |
-| Turn concise intent into bounded work | [Request Compilation](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/REQUEST_COMPILATION.md) |
-| Decide whether consequential work is ready | [AGI Standard](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/AGI_STANDARD.md) |
-| Execute/review/finish a bounded task | [Task Lifecycle](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/TASK_LIFECYCLE.md) |
-| Delegate or communicate across agents | [Helpers and Communication](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/HELPERS_AND_COMMUNICATION.md) |
-| Preserve exact run/review integrity | [Execution Integrity](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/EXECUTION_INTEGRITY.md) |
-| Choose the next task | [Program Steering](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/PROGRAM_STEERING.md) |
-| Recheck the roadmap itself | [Roadmap Trajectory Check](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/ROADMAP_TRAJECTORY_CHECK.md) |
-| Handle failure, friction, drift, or recurrence | [Repair and Learning](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/REPAIR_AND_LEARNING.md) |
-| Test consequential consensus with formal dissent | [10th Seat Review](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/TENTH_SEAT_REVIEW.md) |
-| Find disconnected or misleading records | [Spiderweb Audit](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/SPIDERWEB_AUDIT.md) |
-| Keep active knowledge and history navigable | [Information Lifecycle](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/INFORMATION_LIFECYCLE.md) |
-| Distinguish authority, facts, Skills and context | [Information Classes](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/INFORMATION_CLASSES.md) |
-| Surface new ideas and cross-root insights | [Emergence](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/EMERGENCE.md) |
-| Gather evidence or evaluate alternatives | [Research](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/RESEARCH.md) |
-| Make consequential or safety-sensitive decisions | [Decisions and Safety](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/DECISIONS_AND_SAFETY.md) |
-| Assess blast radius and reversibility | [Risk and Change](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/RISK_AND_CHANGE.md) |
-| Match work to model/harness capability | [Model Capability Routing](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/MODEL_CAPABILITY_ROUTING.md) |
-| Adapt to provider-specific tools | [Provider and Tool Guidance](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/PROVIDER_AND_TOOL_GUIDANCE.md) |
-| Locate runtime/control-plane responsibilities | [Control Plane](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/CONTROL_PLANE.md) |
-| Isolate concurrent writable work | [Worktree Isolation](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/WORKTREE_ISOLATION.md) |
-| Test a workflow in a bounded simulation | [Simulation Design](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/SIMULATION_DESIGN.md) |
-| Represent a project in ProjectUpdater | [Roadmap and ProjectUpdater](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/ROADMAP_AND_PROJECTUPDATER.md) |
-| Recover retained historical provenance | [Source Catalog](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/SOURCE_CATALOG.md) |
+| Frame a durable project | [Project Bootstrap](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/PROJECT_BOOTSTRAP.md) |
+| Turn concise intent into bounded work | [Request Compilation](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/REQUEST_COMPILATION.md) |
+| Decide whether consequential work is ready | [AGI Standard](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/AGI_STANDARD.md) |
+| Execute/review/finish a bounded task | [Task Lifecycle](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/TASK_LIFECYCLE.md) |
+| Delegate or communicate across agents | [Helpers and Communication](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/HELPERS_AND_COMMUNICATION.md) |
+| Preserve exact run/review integrity | [Execution Integrity](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/EXECUTION_INTEGRITY.md) |
+| Choose the next task | [Program Steering](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/PROGRAM_STEERING.md) |
+| Recheck the roadmap itself | [Roadmap Trajectory Check](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/ROADMAP_TRAJECTORY_CHECK.md) |
+| Handle failure, friction, drift, or recurrence | [Repair and Learning](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/REPAIR_AND_LEARNING.md) |
+| Test consequential consensus with formal dissent | [10th Seat Review](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/TENTH_SEAT_REVIEW.md) |
+| Find disconnected or misleading records | [Spiderweb Audit](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/SPIDERWEB_AUDIT.md) |
+| Keep active knowledge and history navigable | [Information Lifecycle](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/INFORMATION_LIFECYCLE.md) |
+| Distinguish authority, facts, Skills and context | [Information Classes](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/INFORMATION_CLASSES.md) |
+| Surface new ideas and cross-root insights | [Emergence](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/EMERGENCE.md) |
+| Gather evidence or evaluate alternatives | [Research](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/RESEARCH.md) |
+| Make consequential or safety-sensitive decisions | [Decisions and Safety](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/DECISIONS_AND_SAFETY.md) |
+| Assess blast radius and reversibility | [Risk and Change](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/RISK_AND_CHANGE.md) |
+| Match work to model/harness capability | [Model Capability Routing](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/MODEL_CAPABILITY_ROUTING.md) |
+| Adapt to provider-specific tools | [Provider and Tool Guidance](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/PROVIDER_AND_TOOL_GUIDANCE.md) |
+| Locate runtime/control-plane responsibilities | [Control Plane](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/CONTROL_PLANE.md) |
+| Isolate concurrent writable work | [Worktree Isolation](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/WORKTREE_ISOLATION.md) |
+| Test a workflow in a bounded simulation | [Simulation Design](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/SIMULATION_DESIGN.md) |
+| Represent a project in ProjectUpdater | [Roadmap and ProjectUpdater](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/ROADMAP_AND_PROJECTUPDATER.md) |
+| Recover retained historical provenance | [Source Catalog](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/SOURCE_CATALOG.md) |
 
 The playbook index remains the canonical trigger/boundary map. For the
 relationships between Spiderweb, information lifecycle and route-cost
@@ -110,33 +125,38 @@ separate top-level methods.
 
 ### Operational independence
 
-Repeatable work may trigger the operational-independence gate inside
-[Task Lifecycle](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/TASK_LIFECYCLE.md).
-Parent success must not depend on the originating session still being present.
+The [Task Lifecycle operational independence gate](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/TASK_LIFECYCLE.md#operational-independence-gate)
+is REQUIRED for repeatable results: first-time rerun/rebuild/refresh/troubleshoot
+instructions, reproducible implementation when feasible, portable secret-free
+configuration, provenance and clean/sample reproduction proof when safe and
+feasible. OIG-DONE makes this part of parent success. OIG-NA-WHOLE is only for
+genuinely one-off work; OIG-NA-AUTO permits only automation to be N/A, retaining
+the best manual reproduction path and proportional proof. Record the reason.
+See [worked example](https://github.com/BigCatMellow/MAPSL/wiki/First-Task-Walkthrough#worked-example--repeatable-csv-report).
 
 ### Independent review and revision binding
 
 Consequential review must be genuinely independent when required and bound to the
 exact substantive revision. See
-[Execution Integrity](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/EXECUTION_INTEGRITY.md)
-and [Checks and Balances](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/docs/CHECKS_AND_BALANCES.md).
+[Execution Integrity](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/EXECUTION_INTEGRITY.md)
+and [Checks and Balances](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/docs/CHECKS_AND_BALANCES.md).
 
 ### MAPS_L merge gate
 
 Every merge to `main` uses `scripts/opcmd_merge.py`, not an ordinary GitHub
 merge path. The canonical rule lives in
-[`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/AGENTS.md).
+[`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/AGENTS.md).
 
 ### Handoff loop closure
 
 Forward-looking handoffs are registered and reconciled through
-[`work/handoffs/README.md`](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/work/handoffs/README.md).
+[`work/handoffs/README.md`](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/work/handoffs/README.md).
 A handoff transfers continuation context, not authority.
 
 ### Repeat-failure escalation
 
 Failures and friction route through
-[Repair and Learning](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/REPAIR_AND_LEARNING.md).
+[Repair and Learning](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/REPAIR_AND_LEARNING.md).
 A repeated same-root-cause failure requires a stronger mechanical countermeasure
 where feasible rather than another instruction paragraph.
 

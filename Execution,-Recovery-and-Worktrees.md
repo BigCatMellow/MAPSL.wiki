@@ -45,7 +45,7 @@ The ordinary `maps claim` piggyback does not enable these opt-in enforcement
 paths. The November 30 candidate defers contracted incidents without an inspected
 checkout; incompatible, drifted or unknown environment results block resume
 without consuming a transient attempt. Compatible cases continue through
-existing gates. See [recovery compatibility](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/runtime/recovery/README.md#environment-compatibility-before-resume).
+existing gates. See [recovery compatibility](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/runtime/recovery/README.md#environment-compatibility-before-resume).
 This is scoped fixture evidence, not live-provider integration proof.
 
 ## Canonical denial and lease expiry
@@ -63,7 +63,7 @@ the denial result into a successful recovery.
 An expired task lease is repaired through claim recovery under the manifest's
 original worker identity. `maps heartbeat` cannot revive an already expired
 lease. See
-[`docs/CONTROL_PLANE_SETUP.md`](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/docs/CONTROL_PLANE_SETUP.md)
+[`docs/CONTROL_PLANE_SETUP.md`](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/docs/CONTROL_PLANE_SETUP.md)
 for the current operator runbook.
 
 ## Stopped and tagged hcom sessions
@@ -126,12 +126,21 @@ branch. The worktree prevents one agent from switching, cleaning, or resetting
 another lane's checkout. It does not grant merge authority.
 
 The procedural owner is
-[`playbook/WORKTREE_ISOLATION.md`](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/WORKTREE_ISOLATION.md).
+[`playbook/WORKTREE_ISOLATION.md`](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/WORKTREE_ISOLATION.md).
 Do not duplicate its command recipe here.
+
+## Ambiguous effects and conflicts
+
+The [historical UNKNOWN resume decision](https://github.com/BigCatMellow/MAPS_Lean/blob/605ce610e0be3334d1da7af2a7c6f5912b6cc05f/work/decisions/2026-09-09-recovery-unknown-same-tick-fallback.md)
+preserves a narrow lesson: non-success UNKNOWN may conceal an external effect.
+Suppress same-tick direct fallback except known pre-dispatch compatibility
+outcomes; retain operation/retry/mutation evidence and re-observe next tick.
+Not a universal idempotency system. For conflicting ownership freeze affected
+work only and reconcile both claims under [Execution Integrity](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/EXECUTION_INTEGRITY.md).
 
 ## Still incomplete
 
-- Capability 6.4 remains **IN PROGRESS**: the production stop caller exists,
+- Capability 6.4 is source **IN PROGRESS** / successor **FINISH**: the production stop caller exists,
   but `BEFORE_DESTRUCTIVE_ACTION` still needs its first real exercised evidence,
   and planned write/credential guards are not complete.
 - H4/E4/6.5 have scoped opt-in boundary validation proof on the integration
@@ -141,7 +150,7 @@ Do not duplicate its command recipe here.
 - Snapshot/rehydration support is not implemented.
 
 Sources: current
-[`runtime/recovery/`](https://github.com/BigCatMellow/MAPSL/tree/985148e86fcdf605166fe75977923d9316d5da1d/runtime/recovery),
-[`CanonicalRunGuard`](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/runtime/policy/harness_guard.py),
+[`runtime/recovery/`](https://github.com/BigCatMellow/MAPSL/tree/3bd713dec7aef004858b553d3b7b2a6e6faa051f/runtime/recovery),
+[`CanonicalRunGuard`](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/runtime/policy/harness_guard.py),
 and the
-[`capability checklist`](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/work/roadmaps/CAPABILITY_CHECKLIST.md).
+[`capability checklist`](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/work/roadmaps/CAPABILITY_CHECKLIST.md).

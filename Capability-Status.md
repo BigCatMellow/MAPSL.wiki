@@ -1,6 +1,6 @@
 # Capability Status
 
-The [capability checklist](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/work/roadmaps/CAPABILITY_CHECKLIST.md) owns
+The [capability checklist](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/work/roadmaps/CAPABILITY_CHECKLIST.md) owns
 source-reported status, successor evidence, next action and finish test.
 The wiki is an orientation surface, not another mutable backlog.
 
@@ -14,6 +14,21 @@ The wiki is an orientation surface, not another mutable backlog.
 
 Source DONE, exact transfer, unit tests, disposable end-to-end exercise and
 live production operation are different kinds of evidence.
+
+## Verify before relying on a capability
+
+For a fresh assessment, pin a dated subsystem inventory and identify the
+applicable revision via [live-state recovery](https://github.com/BigCatMellow/MAPSL/wiki/Development#recover-live-authority-and-state).
+Read the current roadmap/checklist (CAPABILITY_CHECKLIST.md), including source
+status, successor evidence, finish test and trigger. Inspect the production call path / real behavior:
+verify the real caller/path, not only a unit test. Record exact code, tests,
+actual exercise, review and remaining UNKNOWNs; reconcile discrepancies with
+the canonical owner, not a second wiki ledger. Preserve dated evidence links.
+
+For example, 6.21 is source IN PROGRESS / successor VERIFY; 6.4 is source IN
+PROGRESS / successor FINISH; H5 is source DONE / successor VERIFY; H4 and E5
+are source IN PROGRESS / successor VERIFIED for scoped proof. The columns
+are distinct; historical DONE is not production proof.
 
 ## Snapshot — December 3, 2026 inspection
 
@@ -31,12 +46,12 @@ ahead of PR #2 and integrated verification/review remains outstanding.
 | Learning | Governed lesson decisions exercised; authenticated identity and ordinary harness configuration wiring open. |
 | Portability | Disposable Linux setup tested; external target/comparative work needs separate authority and proof. |
 
-Navigate to the checklist's [direction](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/work/roadmaps/CAPABILITY_CHECKLIST.md#direction-and-continuity),
-[execution](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/work/roadmaps/CAPABILITY_CHECKLIST.md#execution-and-reliability),
-[safety](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/work/roadmaps/CAPABILITY_CHECKLIST.md#safety-and-evidence),
-[reasoning](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/work/roadmaps/CAPABILITY_CHECKLIST.md#reasoning-and-context),
-[learning](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/work/roadmaps/CAPABILITY_CHECKLIST.md#learning-and-evaluation)
-or [portability](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/work/roadmaps/CAPABILITY_CHECKLIST.md#usability-and-portability)
+Navigate to the checklist's [direction](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/work/roadmaps/CAPABILITY_CHECKLIST.md#direction-and-continuity),
+[execution](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/work/roadmaps/CAPABILITY_CHECKLIST.md#execution-and-reliability),
+[safety](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/work/roadmaps/CAPABILITY_CHECKLIST.md#safety-and-evidence),
+[reasoning](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/work/roadmaps/CAPABILITY_CHECKLIST.md#reasoning-and-context),
+[learning](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/work/roadmaps/CAPABILITY_CHECKLIST.md#learning-and-evaluation)
+or [portability](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/work/roadmaps/CAPABILITY_CHECKLIST.md#usability-and-portability)
 group. Check exact revision and actual caller before relying on a capability.
 
 Back to [Home](https://github.com/BigCatMellow/MAPSL/wiki/Home). See [Development](https://github.com/BigCatMellow/MAPSL/wiki/Development) for branch status.

@@ -39,7 +39,7 @@ duplicate backlog or extra authority layer is needed.
 
 ## How Spiderweb works
 
-The [Spiderweb Audit](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/SPIDERWEB_AUDIT.md) combines two passes.
+The [Spiderweb Audit](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/SPIDERWEB_AUDIT.md) combines two passes.
 
 1. **Deterministic scan:** inspect Markdown links, stable IDs and structured
    status cues for objective defects and relationship candidates.
@@ -78,9 +78,9 @@ The example is illustrative; it is not a reported project incident.
 
 | Mechanism | Question it answers | Canonical owner |
 | --- | --- | --- |
-| Spiderweb | Can a fresh agent recover surrounding meaning and relationships? | [Spiderweb Audit](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/SPIDERWEB_AUDIT.md) |
-| Information Lifecycle | Is this record active, superseded or archived, and what should still be retained? | [Information Lifecycle](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/INFORMATION_LIFECYCLE.md) |
-| Digital Fungus | How expensive and reliable are the routes through the information corpus? | [Routing maintenance](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/INFORMATION_LIFECYCLE.md#information-routing-maintenance-pass) and [analyzer](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/tools/digital_fungus.py) |
+| Spiderweb | Can a fresh agent recover surrounding meaning and relationships? | [Spiderweb Audit](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/SPIDERWEB_AUDIT.md) |
+| Information Lifecycle | Is this record active, superseded or archived, and what should still be retained? | [Information Lifecycle](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/INFORMATION_LIFECYCLE.md) |
+| Digital Fungus | How expensive and reliable are the routes through the information corpus? | [Routing maintenance](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/INFORMATION_LIFECYCLE.md#information-routing-maintenance-pass) and [analyzer](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/tools/digital_fungus.py) |
 
 Digital Fungus is a read-only route-cost analyzer. It reports graph and
 navigation signals and estimates reading cost using a rough token proxy.
@@ -88,7 +88,7 @@ It does not establish relevance or authority. Use the information-routing
 maintenance pass when real navigation friction warrants it, not as a routine
 cleanup ritual.
 
-Information Classes is a separate concern: [Information Classes](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/playbook/INFORMATION_CLASSES.md)
+Information Classes is a separate concern: [Information Classes](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/INFORMATION_CLASSES.md)
 distinguishes authority, task context, factual knowledge, guidance, tools and
 other information types. Connection does not make a source trustworthy.
 
@@ -115,7 +115,7 @@ python3 tools/digital_fungus.py --root .
 The Spiderweb scanner is advisory by default. Its optional fail-on-broken
 mode covers objective structural findings, not every advisory candidate.
 See [tool details](https://github.com/BigCatMellow/MAPSL/wiki/Operator-and-Developer-Tools#spiderweb-information-integrity-checks)
-and the [scanner source](https://github.com/BigCatMellow/MAPSL/blob/985148e86fcdf605166fe75977923d9316d5da1d/scripts/check_spiderweb.py).
+and the [scanner source](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/scripts/check_spiderweb.py).
 
 ## How it connects to other methods
 
