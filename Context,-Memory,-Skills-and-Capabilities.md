@@ -8,7 +8,7 @@ Back to [Home](https://github.com/BigCatMellow/MAPSL/wiki/Home). For durable rec
 
 ## Seven kinds of information
 
-The [Information Classes](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/INFORMATION_CLASSES.md) method
+The [Information Classes](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/playbook/INFORMATION_CLASSES.md) method
 distinguishes authority/invariants, task context, fact/knowledge, reusable
 Skills/procedures, deterministic flows, tools/capabilities and examples.
 These differ from lifecycle status (active, retired, archived) and from trust
@@ -99,7 +99,7 @@ Before hcom receives the message, the `BEFORE_SEND` memory-provenance guard:
 - permits no-marker/no-provenance input as NO_MEMORY_CONTENT.
 
 The supported renderer supplies the memory_content declaration and embedded
-flag. The [guard](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/runtime/policy/memory_provenance_guard.py) trusts these
+flag. The [guard](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/runtime/policy/memory_provenance_guard.py) trusts these
 producer annotations: it does not independently classify body text. Arbitrary
 or falsely annotated callers are not covered by the same guarantee. This is
 a bounded send seam, not universal interception.
@@ -107,7 +107,7 @@ a bounded send seam, not universal interception.
 The source had not closed 6.22. The November 30 candidate records scoped
 VERIFIED evidence: the real guarded send seam is exercised with fake transport;
 the provenance-denial branch requires injected mis-assembly. This is not a
-live-provider delivery proof. See [tests](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/tests/test_sec5_learning_operator_route.py).
+live-provider delivery proof. See [tests](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/tests/test_sec5_learning_operator_route.py).
 
 ## Skill discovery and progressive loading
 
@@ -193,11 +193,11 @@ Limits that should not be overstated:
 Capability 6.24 therefore remains **FINISH** in the successor checklist.
 
 Sources: current
-[`runtime/context_builder.py`](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/runtime/context_builder.py),
-[`runtime/context_delivery.py`](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/runtime/context_delivery.py),
-[`runtime/skills/`](https://github.com/BigCatMellow/MAPSL/tree/3bd713dec7aef004858b553d3b7b2a6e6faa051f/runtime/skills),
+[`runtime/context_builder.py`](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/runtime/context_builder.py),
+[`runtime/context_delivery.py`](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/runtime/context_delivery.py),
+[`runtime/skills/`](https://github.com/BigCatMellow/MAPSL/tree/e108a4d00f9792795a53407ac4b4f76894c47ba9/runtime/skills),
 and the
-[`capability checklist`](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/work/roadmaps/CAPABILITY_CHECKLIST.md).
+[`capability checklist`](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/work/roadmaps/CAPABILITY_CHECKLIST.md).
 
 ## Context budgets and Capability Packs
 
@@ -210,4 +210,4 @@ Capability Packs (S7 / 6.12) would bundle existing Skill, tool, Hook and
 environment definitions under a versioned reference. They are conditional,
 not an implemented requirement. Reopen only for observed repeated setup
 friction and demonstrate advantage over separate definitions without new
-authority. See the [reasoning/context checklist](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/work/roadmaps/CAPABILITY_CHECKLIST.md#reasoning-and-context).
+authority. See the [reasoning/context checklist](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/work/roadmaps/CAPABILITY_CHECKLIST.md#reasoning-and-context).

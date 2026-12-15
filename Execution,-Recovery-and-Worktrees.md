@@ -45,7 +45,7 @@ The ordinary `maps claim` piggyback does not enable these opt-in enforcement
 paths. The November 30 candidate defers contracted incidents without an inspected
 checkout; incompatible, drifted or unknown environment results block resume
 without consuming a transient attempt. Compatible cases continue through
-existing gates. See [recovery compatibility](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/runtime/recovery/README.md#environment-compatibility-before-resume).
+existing gates. See [recovery compatibility](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/runtime/recovery/README.md#environment-compatibility-before-resume).
 This is scoped fixture evidence, not live-provider integration proof.
 
 ## Canonical denial and lease expiry
@@ -63,7 +63,7 @@ the denial result into a successful recovery.
 An expired task lease is repaired through claim recovery under the manifest's
 original worker identity. `maps heartbeat` cannot revive an already expired
 lease. See
-[`docs/CONTROL_PLANE_SETUP.md`](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/docs/CONTROL_PLANE_SETUP.md)
+[`docs/CONTROL_PLANE_SETUP.md`](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/docs/CONTROL_PLANE_SETUP.md)
 for the current operator runbook.
 
 ## Stopped and tagged hcom sessions
@@ -126,7 +126,7 @@ branch. The worktree prevents one agent from switching, cleaning, or resetting
 another lane's checkout. It does not grant merge authority.
 
 The procedural owner is
-[`playbook/WORKTREE_ISOLATION.md`](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/WORKTREE_ISOLATION.md).
+[`playbook/WORKTREE_ISOLATION.md`](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/playbook/WORKTREE_ISOLATION.md).
 Do not duplicate its command recipe here.
 
 ## Ambiguous effects and conflicts
@@ -136,7 +136,7 @@ preserves a narrow lesson: non-success UNKNOWN may conceal an external effect.
 Suppress same-tick direct fallback except known pre-dispatch compatibility
 outcomes; retain operation/retry/mutation evidence and re-observe next tick.
 Not a universal idempotency system. For conflicting ownership freeze affected
-work only and reconcile both claims under [Execution Integrity](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/EXECUTION_INTEGRITY.md).
+work only and reconcile both claims under [Execution Integrity](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/playbook/EXECUTION_INTEGRITY.md).
 
 ## Still incomplete
 
@@ -150,7 +150,7 @@ work only and reconcile both claims under [Execution Integrity](https://github.c
 - Snapshot/rehydration support is not implemented.
 
 Sources: current
-[`runtime/recovery/`](https://github.com/BigCatMellow/MAPSL/tree/3bd713dec7aef004858b553d3b7b2a6e6faa051f/runtime/recovery),
-[`CanonicalRunGuard`](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/runtime/policy/harness_guard.py),
+[`runtime/recovery/`](https://github.com/BigCatMellow/MAPSL/tree/e108a4d00f9792795a53407ac4b4f76894c47ba9/runtime/recovery),
+[`CanonicalRunGuard`](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/runtime/policy/harness_guard.py),
 and the
-[`capability checklist`](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/work/roadmaps/CAPABILITY_CHECKLIST.md).
+[`capability checklist`](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/work/roadmaps/CAPABILITY_CHECKLIST.md).

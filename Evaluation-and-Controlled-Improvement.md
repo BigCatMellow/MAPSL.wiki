@@ -11,9 +11,9 @@ adding mechanisms. Back to [Home](https://github.com/BigCatMellow/MAPSL/wiki/Hom
 | 2 — Controlled agent tasks | Matched inputs/tools, real task acceptance, scope, cost, time and interventions under a frozen protocol | General production performance |
 | 3 — Production outcomes | Real task/run/outcome evidence and operator-visible results | Causal improvement without an appropriate comparison |
 
-The [end-to-end benchmark protocol](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/work/evals/maps-end-to-end-benchmark-v1.json)
+The [end-to-end benchmark protocol](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/work/evals/maps-end-to-end-benchmark-v1.json)
 defines controlled and production scenarios. Its
-[result validator](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/runtime/benchmark_results.py) checks the frozen
+[result validator](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/runtime/benchmark_results.py) checks the frozen
 protocol identity, evidence classes, provenance and result shape. A contract
 test is not a completed agent or production experiment.
 
@@ -21,15 +21,15 @@ test is not a completed agent or production experiment.
 
 1. Record the actual outcome and preserve the evidence.
 2. Classify uncertainty and localize failure; use
-   [Repair and Learning](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/REPAIR_AND_LEARNING.md) for triage.
-3. Freeze a representative [regression case](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/runtime/evaluation/regression_case.py).
+   [Repair and Learning](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/playbook/REPAIR_AND_LEARNING.md) for triage.
+3. Freeze a representative [regression case](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/runtime/evaluation/regression_case.py).
 4. Compare baseline and candidate on identical cases with immutable references.
 5. Preserve adverse, unknown and unrun results as well as gains.
 6. Propose a scoped, versioned, reversible improvement; require applicable
    independent review and operator authority before promotion.
 7. Observe subsequent outcomes and retire/supersede stale guidance.
 
-The [deterministic evaluator](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/runtime/evaluation/evaluator.py) compares
+The [deterministic evaluator](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/runtime/evaluation/evaluator.py) compares
 supplied results with PASS, FAIL, UNKNOWN and NOT_RUN properties and
 IMPROVED, REGRESSED, UNCHANGED or INCOMPLETE comparisons. A higher score does
 not automatically change policy, harness configuration or production code.
@@ -38,8 +38,8 @@ guidance separately from test results.
 
 ## Research experiments and comparison design
 
-The [R&D report](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/work/research/2026-11-26-rd-status.md) and
-[comparative work-system study](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/work/research/2026-11-26-work-system-research.md)
+The [R&D report](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/work/research/2026-11-26-rd-status.md) and
+[comparative work-system study](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/work/research/2026-11-26-work-system-research.md)
 preserve current baselines, failures, and proposed experiments. EXP-A and
 the broader EXP-B have measured Skill routing outcomes; L4 still owes
 reconciliation or proof of the remaining Hooks, ACI, environment and
@@ -73,6 +73,6 @@ when representative data exists, not targets to game.
 | Snapshot / rehydration (E7 / 6.17) | Conditional on repeated reconstruction cost or failure after isolation proof; compare against spec-based rebuild. |
 
 These are retained proposals, not advertised production features. The
-[learning/evaluation checklist](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/work/roadmaps/CAPABILITY_CHECKLIST.md#learning-and-evaluation)
+[learning/evaluation checklist](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/work/roadmaps/CAPABILITY_CHECKLIST.md#learning-and-evaluation)
 owns their finish tests and reactivation triggers. No autonomous self-modifying
 harness or mandatory experiment pipeline is implied.

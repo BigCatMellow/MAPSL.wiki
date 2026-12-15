@@ -14,19 +14,19 @@ Back to [Home](https://github.com/BigCatMellow/MAPSL/wiki/Home) · [Development]
 | --- | --- |
 | [HPOM — Human-Paced Orchestration Model](https://github.com/BigCatMellow/MAPS_Lean/blob/605ce610e0be3334d1da7af2a7c6f5912b6cc05f/legacy/MAP-System/MAP_System/shared/hpom.md) | Match worker/model cost, competence and human interruption to the actual task. Consolidated into [worker routing](https://github.com/BigCatMellow/MAPSL/wiki/Orchestration-and-Worker-Routing); old model lists and authority tiers are historical. |
 | [Prime Agent](https://github.com/BigCatMellow/MAPS_Lean/blob/605ce610e0be3334d1da7af2a7c6f5912b6cc05f/work/roadmaps/prime-agent-capability-roadmap.md) | Harness around the worker: continuity, tool/session lifecycle, bindings, deterministic flows and learning. Its useful responsibilities route to [runtime architecture](https://github.com/BigCatMellow/MAPSL/wiki/Runtime-Architecture-and-Controls); no separate Prime orchestrator or adoption assumed. |
-| [Harada full-map candidate](https://github.com/BigCatMellow/MAPS_Lean/blob/f5f2e21bb0cfa5872d86baaafc1f8c89378e0a7c/work/roadmaps/harada-full-map/DEPENDENCIES.md) | Goal-first dependency map covering intent, tasks, harness, continuity, context, safety, evidence, adoption and outcomes. Supports the current [acceptance dimensions](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/work/roadmaps/00-MASTER-MAPS-CAPABILITY-ROADMAP.md#full-system-acceptance-dimensions); not a mandatory parallel hierarchy. |
-| [Operator Intent Compiler](https://github.com/BigCatMellow/MAPS_Lean/blob/605ce610e0be3334d1da7af2a7c6f5912b6cc05f/work/roadmaps/operator-intent-compiler.md) | Convert ordinary human intent into a bounded task before assembling worker context. Retained as [Request Compilation](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/REQUEST_COMPILATION.md), not a separate task database. |
+| [Harada full-map candidate](https://github.com/BigCatMellow/MAPS_Lean/blob/f5f2e21bb0cfa5872d86baaafc1f8c89378e0a7c/work/roadmaps/harada-full-map/DEPENDENCIES.md) | Goal-first dependency map covering intent, tasks, harness, continuity, context, safety, evidence, adoption and outcomes. Supports the current [acceptance dimensions](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/work/roadmaps/00-MASTER-MAPS-CAPABILITY-ROADMAP.md#full-system-acceptance-dimensions); not a mandatory parallel hierarchy. |
+| [Operator Intent Compiler](https://github.com/BigCatMellow/MAPS_Lean/blob/605ce610e0be3334d1da7af2a7c6f5912b6cc05f/work/roadmaps/operator-intent-compiler.md) | Convert ordinary human intent into a bounded task before assembling worker context. Retained as [Request Compilation](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/playbook/REQUEST_COMPILATION.md), not a separate task database. |
 | [GitHub asynchronous work pull](https://github.com/BigCatMellow/MAPS_Lean/blob/605ce610e0be3334d1da7af2a7c6f5912b6cc05f/work/roadmaps/github-async-work-pull.md) | Historical browser coordination using operator-bound TOWER, ANVIL/FOUNDRY, SENTINEL and SWITCHYARD roles. Preserve dependency-first work, review independence and live GitHub truth; do not impose that roster on other targets. |
-| Command Center, WezTerm and terminal watchers | Historical operator cockpit, terminal and fleet presentation. Canonical task truth is independent of UI/session liveness; see [source catalog](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/SOURCE_CATALOG.md) and [runtime map](https://github.com/BigCatMellow/MAPSL/wiki/Runtime-Architecture-and-Controls). |
-| Mission Control | Small operator status surface rather than another task store; see [status and waits](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/runtime/README.md#status-surface-v1). |
+| Command Center, WezTerm and terminal watchers | Historical operator cockpit, terminal and fleet presentation. Canonical task truth is independent of UI/session liveness; see [source catalog](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/playbook/SOURCE_CATALOG.md) and [runtime map](https://github.com/BigCatMellow/MAPSL/wiki/Runtime-Architecture-and-Controls). |
+| Mission Control | Small operator status surface rather than another task store; see [status and waits](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/runtime/README.md#status-surface-v1). |
 | RnS / hcom | Optional recovery and session transport, not task ownership or policy; see [execution and recovery](https://github.com/BigCatMellow/MAPSL/wiki/Execution%2C-Recovery-and-Worktrees). |
-| ProjectUpdater | Trackable Markdown roadmap/checklist representation, not execution authority; see [roadmap method](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/ROADMAP_AND_PROJECTUPDATER.md). |
+| ProjectUpdater | Trackable Markdown roadmap/checklist representation, not execution authority; see [roadmap method](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/playbook/ROADMAP_AND_PROJECTUPDATER.md). |
 | GROW | Proposed improvement function considered against existing JUDGE/LEARN. No separate adopted subsystem; see [research and evaluation](https://github.com/BigCatMellow/MAPSL/wiki/Evaluation-and-Controlled-Improvement). |
 
-The [source catalog](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/SOURCE_CATALOG.md) maps older
+The [source catalog](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/playbook/SOURCE_CATALOG.md) maps older
 bootstrapping, context, review, decision, permission, risk, research and
 self-repair systems to condensed current owners. The
-[branch evidence](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/migration/branch-evidence.md) preserves 102 original
+[branch evidence](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/migration/branch-evidence.md) preserves 102 original
 branch witnesses; a branch name or a historical DONE label is not proof of
 current successor behavior.
 
@@ -62,7 +62,7 @@ separate current capability.
 
 ## What the earlier experiments taught
 
-The [historical evidence audit](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/migration/history-evidence.md)
+The [historical evidence audit](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/migration/history-evidence.md)
 preserves both positive and negative results.
 
 - A compact orientation packet initially omitted a required read-before-write
@@ -88,7 +88,7 @@ preserves both positive and negative results.
 See the [legacy idea-recovery audit](https://github.com/BigCatMellow/MAPS_Lean/blob/605ce610e0be3334d1da7af2a7c6f5912b6cc05f/migration/LEGACY_IDEA_RECOVERY_AUDIT.md)
 for the original 19 recovered mechanism/lesson categories and unresolved
 audit scope. The original audit explicitly did not claim full-line coverage
-of all legacy records. The successor [reconciliation](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/migration/reconciliation.md)
+of all legacy records. The successor [reconciliation](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/migration/reconciliation.md)
 preserves historical gaps, including three owner-dispositioned claims whose
 primary evidence was not located. Do not turn these into verified facts.
 
@@ -120,20 +120,20 @@ harness, Skills/tools, evaluation/reliability, and security/authority.
 
 These are researched examples, not integrated dependencies or claims of
 their comparative superiority. The successor
-[work-system study](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/work/research/2026-11-26-work-system-research.md)
+[work-system study](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/work/research/2026-11-26-work-system-research.md)
 owns the more recent candidate comparisons; [Work System and Research](https://github.com/BigCatMellow/MAPSL/wiki/Work-System-and-Research)
 routes current intrinsic-inquiry work.
 
 ## Unresolved history and operator concerns
 
-The [work audit](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/migration/work-evidence.md#five-operator-concerns)
+The [work audit](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/migration/work-evidence.md#five-operator-concerns)
 preserves five concerns: Pilot Project Folder (target-local continuity),
 competitor add-ons (tested adoption), Map the System (authoritative coverage),
 HCOM messages (explicit message lineage/limits) and Wiki update
 (accurate orientation). The wiki helps explain them; it does not close their
 underlying implementation obligations.
 
-The [master roadmap](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/work/roadmaps/00-MASTER-MAPS-CAPABILITY-ROADMAP.md)
-and [checklist](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/work/roadmaps/CAPABILITY_CHECKLIST.md) remain the
+The [master roadmap](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/work/roadmaps/00-MASTER-MAPS-CAPABILITY-ROADMAP.md)
+and [checklist](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/work/roadmaps/CAPABILITY_CHECKLIST.md) remain the
 single development route. At cutover, reconcile source deltas and open work.
 A historical snapshot is not a substitute for current inspection.

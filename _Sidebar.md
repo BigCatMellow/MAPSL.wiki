@@ -27,4 +27,4 @@
 
 [Recover live authority and state](https://github.com/BigCatMellow/MAPSL/wiki/Development#recover-live-authority-and-state)
 
-Snapshot evidence: [Candidate contract](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/AGENTS.md) · [Dated state](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/state/CURRENT.md) · [Dated roadmap](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/work/roadmaps/00-MASTER-MAPS-CAPABILITY-ROADMAP.md)
+Snapshot evidence: [Candidate contract](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/AGENTS.md) · [Dated state](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/state/CURRENT.md) · [Dated roadmap](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/work/roadmaps/00-MASTER-MAPS-CAPABILITY-ROADMAP.md)

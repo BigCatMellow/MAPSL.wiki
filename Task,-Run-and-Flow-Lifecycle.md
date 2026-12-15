@@ -29,7 +29,7 @@ the parent roadmap is complete. The orchestration operator reconciles the child
 result and continues with the next eligible work inside the approved scope.
 
 Canonical lifecycle details live in
-[`playbook/TASK_LIFECYCLE.md`](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/TASK_LIFECYCLE.md).
+[`playbook/TASK_LIFECYCLE.md`](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/playbook/TASK_LIFECYCLE.md).
 
 ## Task contract and AGI readiness
 
@@ -45,7 +45,7 @@ guessing and prove success. It is different from run binding:
   worktree, and limits did this attempt receive?
 
 AGI means **Agent-Grade Instructions**, not artificial general intelligence.
-The [AGI Standard](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/AGI_STANDARD.md) specifies ten core fields,
+The [AGI Standard](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/playbook/AGI_STANDARD.md) specifies ten core fields,
 conditional extensions and fresh-agent checks. A request compiler converts
 human intent and live evidence into those existing fields without expanding
 permission. See [Work System and Research](https://github.com/BigCatMellow/MAPSL/wiki/Work-System-and-Research#request-compilation-and-agi).
@@ -55,7 +55,7 @@ fresh-agent, no-guess, scope, authority, completion, failure and continuation.
 Failed tests return to shaping, research, authority resolution or dependency
 recovery as appropriate. Runtime readiness validation is structural, not
 semantic proof: a criterion saying "make it good" cannot prove observable
-acceptance merely because its field exists. See [AGI Standard](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/playbook/AGI_STANDARD.md).
+acceptance merely because its field exists. See [AGI Standard](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/playbook/AGI_STANDARD.md).
 Repeatable work also requires the [operational independence gate](https://github.com/BigCatMellow/MAPSL/wiki/Methods-and-Protocols#operational-independence) before DONE.
 
 ## Runs and session lineage
@@ -100,7 +100,7 @@ submission and independent review using local fixtures.
 The November 30 integration batch adds opt-in submit/review-start validation
 against the recorded EnvironmentSpec. Enforced non-PASSED results refuse the
 transition; advisory results are recorded without refusal. See
-[boundary validation](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/runtime/README.md#boundary-validation) and
+[boundary validation](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/runtime/README.md#boundary-validation) and
 [Development](https://github.com/BigCatMellow/MAPSL/wiki/Development) for acceptance limits.
 
 ## Review-subject freshness
@@ -150,4 +150,4 @@ evidence; the reviewer/operator must still judge those gaps. The flow does not
 create a separate universal `RELEASED` task state.
 
 Source: current CLI and
-[`CAPABILITY_CHECKLIST.md`](https://github.com/BigCatMellow/MAPSL/blob/3bd713dec7aef004858b553d3b7b2a6e6faa051f/work/roadmaps/CAPABILITY_CHECKLIST.md).
+[`CAPABILITY_CHECKLIST.md`](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/work/roadmaps/CAPABILITY_CHECKLIST.md).
