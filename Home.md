@@ -50,7 +50,7 @@ competent ordinary agent-assisted work remains unproven.
 This Wiki is the **orientation surface for a fresh agent** and an explanation
 layer. It is **not an authority store** or a source of live task state. For work
 in this repository, the applicable live target contract (candidate snapshot:
-[`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/AGENTS.md)),
+[`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/c306e7738d150f32b6a2efbdb2d9759ead34a454/AGENTS.md)),
 approved roadmap/task scope, runtime state, merged code/tests, and current
 GitHub evidence take precedence.
 
@@ -69,7 +69,7 @@ Read only the relevant specialist page: [Methods](https://github.com/BigCatMello
 [Runtime Architecture and Controls](https://github.com/BigCatMellow/MAPSL/wiki/Runtime-Architecture-and-Controls),
 or [Capability Status](https://github.com/BigCatMellow/MAPSL/wiki/Capability-Status). The sidebar owns the complete navigation.
 
-The candidate [docs/FIRST_RUN.md](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/docs/FIRST_RUN.md) and other projected
+The candidate [docs/FIRST_RUN.md](https://github.com/BigCatMellow/MAPSL/blob/c306e7738d150f32b6a2efbdb2d9759ead34a454/docs/FIRST_RUN.md) and other projected
 repository links are **pinned snapshots**, not live authority. The normal
 repository reading budget is:
 
@@ -132,7 +132,7 @@ verification failure mode.
 ## Optional `/pilot` entry point
 
 The repository includes a thin Agent Skill at
-[`/.claude/skills/pilot/SKILL.md`](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/.claude/skills/pilot/SKILL.md).
+[`/.claude/skills/pilot/SKILL.md`](https://github.com/BigCatMellow/MAPSL/blob/c306e7738d150f32b6a2efbdb2d9759ead34a454/.claude/skills/pilot/SKILL.md).
 When a client discovers it, `/pilot` invokes the MAPS_L operating method. It is
 not another authority source and does not import MAPSL-specific permission
 into the target project.

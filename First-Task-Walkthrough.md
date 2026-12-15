@@ -25,9 +25,9 @@ What would require fresh human reauthorization?
 
 If the target project has local agent instructions, read them. If working inside
 MAPSL, [recover live authority and state](https://github.com/BigCatMellow/MAPSL/wiki/Development#recover-live-authority-and-state) first. The pinned candidate entry route is
-[`docs/FIRST_RUN.md`](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/docs/FIRST_RUN.md)
+[`docs/FIRST_RUN.md`](https://github.com/BigCatMellow/MAPSL/blob/c306e7738d150f32b6a2efbdb2d9759ead34a454/docs/FIRST_RUN.md)
 and the sole repository-wide contract is
-[`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/AGENTS.md).
+[`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/c306e7738d150f32b6a2efbdb2d9759ead34a454/AGENTS.md).
 
 Do not transplant MAPSL-specific permissions into another repository.
 
@@ -51,7 +51,7 @@ If authoritative sources materially disagree, freeze only the affected work.
 Record both claims and evidence; inspect the actual lease, decision or revision.
 Resolve inside authority or escalate the true boundary; keep independent safe
 work moving. Two ownership claims do not license either worker to overwrite
-the other. See [Execution Integrity](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/playbook/EXECUTION_INTEGRITY.md).
+the other. See [Execution Integrity](https://github.com/BigCatMellow/MAPSL/blob/c306e7738d150f32b6a2efbdb2d9759ead34a454/playbook/EXECUTION_INTEGRITY.md).
 
 A fresh operator should know what is true **now** before deciding what happens
 next.
@@ -61,7 +61,7 @@ next.
 ## Step 2 — Define DONE and shape the work
 
 If the project spans sessions, multiple tasks, or multiple agents, first use
-[`PROJECT_BOOTSTRAP.md`](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/playbook/PROJECT_BOOTSTRAP.md)
+[`PROJECT_BOOTSTRAP.md`](https://github.com/BigCatMellow/MAPSL/blob/c306e7738d150f32b6a2efbdb2d9759ead34a454/playbook/PROJECT_BOOTSTRAP.md)
 to inspect reality, define the parent DONE condition, plan backward, build the
 working roadmap, and identify the first wave. Do not jump straight into isolated
 child tasks without a coherent parent destination.
@@ -85,9 +85,9 @@ FAILURE / RECOVERY / ESCALATION
 ```
 
 Inside MAPSL, the canonical template is
-[`templates/task.md`](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/templates/task.md)
+[`templates/task.md`](https://github.com/BigCatMellow/MAPSL/blob/c306e7738d150f32b6a2efbdb2d9759ead34a454/templates/task.md)
 and consequential work must be `AGI READY` under
-[`playbook/AGI_STANDARD.md`](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/playbook/AGI_STANDARD.md).
+[`playbook/AGI_STANDARD.md`](https://github.com/BigCatMellow/MAPSL/blob/c306e7738d150f32b6a2efbdb2d9759ead34a454/playbook/AGI_STANDARD.md).
 
 The purpose is not longer prompts. It is removing consequential ambiguity.
 
@@ -328,10 +328,10 @@ If those answers are unclear, the orchestration state is not yet healthy.
 Do not rely on this wiki for repo-specific commands or current queue state.
 Discover the applicable live revision using [Development](https://github.com/BigCatMellow/MAPSL/wiki/Development#recover-live-authority-and-state). The following are pinned candidate references:
 
-- [`docs/FIRST_RUN.md`](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/docs/FIRST_RUN.md)
-- [`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/AGENTS.md)
-- [`playbook/INDEX.md`](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/playbook/INDEX.md)
-- [`docs/CHECKS_AND_BALANCES.md`](https://github.com/BigCatMellow/MAPSL/blob/e108a4d00f9792795a53407ac4b4f76894c47ba9/docs/CHECKS_AND_BALANCES.md)
+- [`docs/FIRST_RUN.md`](https://github.com/BigCatMellow/MAPSL/blob/c306e7738d150f32b6a2efbdb2d9759ead34a454/docs/FIRST_RUN.md)
+- [`AGENTS.md`](https://github.com/BigCatMellow/MAPSL/blob/c306e7738d150f32b6a2efbdb2d9759ead34a454/AGENTS.md)
+- [`playbook/INDEX.md`](https://github.com/BigCatMellow/MAPSL/blob/c306e7738d150f32b6a2efbdb2d9759ead34a454/playbook/INDEX.md)
+- [`docs/CHECKS_AND_BALANCES.md`](https://github.com/BigCatMellow/MAPSL/blob/c306e7738d150f32b6a2efbdb2d9759ead34a454/docs/CHECKS_AND_BALANCES.md)
 - live GitHub/CI and the active roadmap/task
 
 Repository mechanics change faster than this orientation page. The actual applicable contract and live state win, not these pinned links.
